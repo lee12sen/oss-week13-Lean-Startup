@@ -1,0 +1,14 @@
+{"personaId":"P10","decisions":[
+{"sessionId":"P10-s01","selectedRank":3,"seconds":15,"reason":"TalkBack으로 위에서부터 들었는데 첫 카드는 대출 중, 둘째는 상태 확인 필요라서 넘기고 세 번째에서 처음 들린 '대출 가능'을 눌렀습니다."},
+{"sessionId":"P10-s02","selectedRank":1,"seconds":6,"reason":"첫 카드가 바로 대출 가능이라 눌러서 위치를 확인하려 했습니다. 사상구라 멀어 보이긴 합니다."},
+{"sessionId":"P10-s03","selectedRank":null,"seconds":24,"reason":"다섯 곳을 끝까지 들었는데 대출 가능한 곳이 하나도 없고 마지막은 상태 확인 필요뿐이라 그냥 나왔습니다."},
+{"sessionId":"P10-s04","selectedRank":1,"seconds":7,"reason":"첫 카드가 대출 가능이라 일단 눌렀습니다. 대중교통으로 갈 만한지는 주소만으로 판단하기 어렵습니다."},
+{"sessionId":"P10-s05","selectedRank":2,"seconds":9,"reason":"첫 카드는 대출 중이라 넘기고, 두 번째 시민도서관이 대출 가능이라 눌렀습니다."},
+{"sessionId":"P10-s06","selectedRank":1,"seconds":5,"reason":"맨 위 구덕도서관이 대출 가능이라 더 듣지 않고 바로 눌렀습니다."},
+{"sessionId":"P10-s07","selectedRank":2,"seconds":9,"reason":"첫 카드는 대출 중, 두 번째 연산도서관이 대출 가능이고 지하철로 가기 쉬운 곳이라 눌렀습니다."},
+{"sessionId":"P10-s08","selectedRank":1,"seconds":11,"reason":"상단 안내문을 먼저 다 듣고 나서, 첫 카드 구덕도서관이 대출 가능이라 눌렀습니다."},
+{"sessionId":"P10-s09","selectedRank":2,"seconds":9,"reason":"첫 카드는 대출 중이라 넘기고, 두 번째 부산도서관이 유일하게 대출 가능이라 눌렀습니다."},
+{"sessionId":"P10-s10","selectedRank":2,"seconds":9,"reason":"첫 카드는 대출 중, 두 번째 연산도서관이 대출 가능이고 대중교통 접근이 좋아 눌렀습니다."},
+{"sessionId":"P10-s11","selectedRank":1,"seconds":5,"reason":"찾던 책인데 맨 위가 대출 가능이라 바로 눌렀습니다. 순서가 잘 맞아서 편했습니다."},
+{"sessionId":"P10-s12","selectedRank":3,"seconds":13,"reason":"앞의 두 곳이 모두 대출 중이라 끝까지 듣고, 마지막 부산도서관이 대출 가능이라 눌렀습니다."}
+]}

@@ -3,7 +3,7 @@
 [BooksMap](https://github.com/lee12sen/booksmap)(부산 공공도서관 통합 검색 서비스)을 대상으로 Lean Startup의 **Build → Measure → Learn** 사이클을 실습한 기록입니다.
 
 - **과제 1 (MVP 구축):** 사용자 시나리오 기반 MVP를 만들고, LLM으로 만든 서로 다른 페르소나 10명에게서 사용성 피드백을 받습니다.
-- **과제 2 (A/B 테스트):** Feature Flag 기반 A/B 테스트를 2주간 운영해 핵심 지표 변화를 측정합니다.
+- **과제 2 (A/B 테스트):** Feature Flag 기반 A/B 테스트로 핵심 지표 변화를 측정합니다. 과제 조건은 2주 운영이지만, 일정 문제로 하루 동안 LLM 페르소나 시뮬레이션으로 대체했습니다 ([ADR-003](decisions/ADR-003-one-day-simulation.md)).
 
 앱 코드는 booksmap 레포에 있고, 이 레포에는 실험 문서, 데이터, 결정 기록을 둡니다.
 
@@ -22,6 +22,7 @@ personas/
   prompts/P01~P10.txt        LLM 시스템 프롬프트 (생성됨)
 scripts/
   build-personas.mjs         personas.json → personas.md, prompts/ 생성
+  ab-sim/                    A/B 시뮬레이션 (세션 생성, 이벤트 재생, 분석)
 feedback/                    페르소나별 사용성 테스트 피드백
 data/                        A/B 테스트 원본 이벤트 로그와 집계 결과
 decisions/                   결정 기록 (ADR)
@@ -38,8 +39,8 @@ decisions/                   결정 기록 (ADR)
 ### 과제 2: A/B 테스트
 - [x] 2가지 변형(Variant) 구현 → [docs/04](docs/04-ab-experiment-design.md), [booksmap#46](https://github.com/lee12sen/booksmap/pull/46)
 - [x] Feature Flag로 사용자 그룹별 노출 제어 → [booksmap#46](https://github.com/lee12sen/booksmap/pull/46)
-- [ ] 2주간 핵심 지표 데이터 수집 → [data](data/)
-- [ ] 통계적 유의성 검증, 승자 결정과 배포 → [docs/05](docs/05-results-and-decision.md)
+- [x] 핵심 지표 데이터 수집 → [data](data/) (2주 대신 하루 시뮬레이션, [ADR-003](decisions/ADR-003-one-day-simulation.md))
+- [x] 통계적 유의성 검증, 승자 결정 → [docs/05](docs/05-results-and-decision.md) (유의한 차이 없음, A 유지)
 
 ## 결정 기록
 
@@ -47,3 +48,5 @@ decisions/                   결정 기록 (ADR)
 |---|---|---|
 | [ADR-001](decisions/ADR-001-use-booksmap.md) | 실습 대상으로 새 앱 대신 BooksMap 사용 | 2026-12-05 |
 | [ADR-002](decisions/ADR-002-sort-within-5-libraries.md) | B 변형은 기존 5곳 안에서 정렬만 바꿈 | 2026-12-05 |
+| [ADR-003](decisions/ADR-003-one-day-simulation.md) | A/B 테스트를 2주 운영 대신 하루 시뮬레이션으로 대체 | 2026-12-05 |
+| [ADR-004](decisions/ADR-004-keep-control-order.md) | 도서관 결과 정렬은 A(현재 순서) 유지 | 2026-12-05 |

@@ -1,0 +1,14 @@
+{"personaId":"P05","decisions":[
+{"sessionId":"P05-s01","selectedRank":3,"seconds":12,"reason":"사하는 대출 중이고 4개 다 훑어보니 대출 가능한 건 구덕 하나뿐이라 거기 위치 찍어봄"},
+{"sessionId":"P05-s02","selectedRank":1,"seconds":8,"reason":"대출 가능한 데가 연산 하나라 멀어도 일단 위치는 확인해봐야지"},
+{"sessionId":"P05-s03","selectedRank":1,"seconds":13,"reason":"확인 못 한 1곳 안내 읽고 비교해보니 대출 가능은 구덕이랑 부산도서관, 하단에서 가까운 구덕부터 눌러봄"},
+{"sessionId":"P05-s04","selectedRank":1,"seconds":5,"reason":"맨 위 부산도서관이 대출 가능이고 사상이면 가까우니까 바로 누름"},
+{"sessionId":"P05-s05","selectedRank":3,"seconds":14,"reason":"대출 가능이 세 군데인데 주소 비교하면 서구 구덕이 하단에서 제일 가까움"},
+{"sessionId":"P05-s06","selectedRank":2,"seconds":11,"reason":"시민도서관도 되지만 초읍은 멀고, 사상 부산도서관도 대출 가능이라 그쪽으로"},
+{"sessionId":"P05-s07","selectedRank":3,"seconds":10,"reason":"위 두 개 다 대출 중이고 빌릴 수 있는 건 부산도서관뿐이라 그거 누름"},
+{"sessionId":"P05-s08","selectedRank":null,"seconds":15,"reason":"전부 대출 중이거나 확인 필요인데 반납 예정일도 예약도 없으니 그냥 원래 도서관 사이트 가서 예약 걸지"},
+{"sessionId":"P05-s09","selectedRank":5,"seconds":16,"reason":"사하는 상태 확인 필요라 못 믿겠고, 대출 가능한 곳 중엔 서동·명장보다 시민도서관이 그나마 덜 멀어서"},
+{"sessionId":"P05-s10","selectedRank":3,"seconds":9,"reason":"사하도서관이 대출 가능이네, 우리 동네니까 바로 거기"},
+{"sessionId":"P05-s11","selectedRank":1,"seconds":6,"reason":"맨 위 구덕이 대출 가능, 나머진 다 대출 중이라 고민할 것도 없음"},
+{"sessionId":"P05-s12","selectedRank":2,"seconds":7,"reason":"해운대랑 시민은 대출 중이고 연산만 대출 가능이라 그거 확인"}
+]}

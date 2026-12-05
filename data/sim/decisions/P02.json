@@ -1,0 +1,14 @@
+{"personaId":"P02","decisions":[
+{"sessionId":"P02-s01","selectedRank":null,"seconds":11,"reason":"우동의 해운대도서관과 반송은 모두 대출 중이고 1순위는 사상구라 퇴근길에 갈 곳이 없으니 바로 닫습니다."},
+{"sessionId":"P02-s02","selectedRank":3,"seconds":10,"reason":"대출 가능한 곳 중 금정·초읍보다 동래 명장동이 센텀에서 가장 가까워 보여 위치부터 확인합니다."},
+{"sessionId":"P02-s03","selectedRank":1,"seconds":9,"reason":"전부 서부산 쪽이라 내키지 않지만, 초읍동이 지도에서 실제로 얼마나 먼지 한 번 확인해 봅니다."},
+{"sessionId":"P02-s04","selectedRank":null,"seconds":9,"reason":"대출 가능한 곳이 서구 동대신동 하나뿐이라 퇴근 동선과 전혀 맞지 않아 볼 필요가 없습니다."},
+{"sessionId":"P02-s05","selectedRank":1,"seconds":6,"reason":"우동 해운대도서관은 대출 중이니, 대출 가능한 연산동이 퇴근길에 들를 만한지 바로 확인합니다."},
+{"sessionId":"P02-s06","selectedRank":4,"seconds":15,"reason":"확인 실패 안내가 걸리지만, 대출 가능한 곳은 서구·사상구뿐이라 그나마 가까운 명장동 위치를 눌러 봅니다."},
+{"sessionId":"P02-s07","selectedRank":null,"seconds":6,"reason":"사상구 부산도서관밖에 없어 해운대에서 갈 이유가 없고, 운영시간도 안 보여 그냥 나갑니다."},
+{"sessionId":"P02-s08","selectedRank":2,"seconds":8,"reason":"명장은 대출 중이라 넘기고, 대출 가능한 연산동이 동선상 제일 낫다고 보고 선택합니다."},
+{"sessionId":"P02-s09","selectedRank":3,"seconds":13,"reason":"대출 가능한 두 곳은 너무 멀어서, 상태는 불확실해도 위치가 나은 연산동부터 확인합니다."},
+{"sessionId":"P02-s10","selectedRank":1,"seconds":7,"reason":"대출 가능한 곳이 사상구 하나라 멀다는 건 알지만 지도에서 거리감만 확인해 봅니다."},
+{"sessionId":"P02-s11","selectedRank":null,"seconds":9,"reason":"해운대·반송·연산 모두 대출 중이고 남은 건 상태 불명의 사상구라 오늘은 포기합니다."},
+{"sessionId":"P02-s12","selectedRank":2,"seconds":7,"reason":"대출 가능한 곳 중 동래 명장동이 센텀에서 가장 가까우니 바로 누릅니다."}
+]}

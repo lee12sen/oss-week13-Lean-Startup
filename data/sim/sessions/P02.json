@@ -1,0 +1,389 @@
+{
+  "personaId": "P02",
+  "sessions": [
+    {
+      "sessionId": "P02-s01",
+      "bookTitle": "세이노의 가르침",
+      "failedNotice": null,
+      "libraries": [
+        {
+          "rank": 1,
+          "libraryName": "부산도서관",
+          "address": "부산광역시 사상구 덕포동",
+          "badge": "상태 확인 필요"
+        },
+        {
+          "rank": 2,
+          "libraryName": "부산광역시립시민도서관",
+          "address": "부산광역시 부산진구 초읍동",
+          "badge": "대출 중"
+        },
+        {
+          "rank": 3,
+          "libraryName": "부산광역시립해운대도서관",
+          "address": "부산광역시 해운대구 우동",
+          "badge": "대출 중"
+        },
+        {
+          "rank": 4,
+          "libraryName": "부산광역시립반송도서관",
+          "address": "부산광역시 해운대구 반송동",
+          "badge": "대출 중"
+        },
+        {
+          "rank": 5,
+          "libraryName": "부산광역시립연산도서관",
+          "address": "부산광역시 연제구 연산동",
+          "badge": "대출 중"
+        }
+      ]
+    },
+    {
+      "sessionId": "P02-s02",
+      "bookTitle": "어린 왕자",
+      "failedNotice": null,
+      "libraries": [
+        {
+          "rank": 1,
+          "libraryName": "부산광역시립서동도서관",
+          "address": "부산광역시 금정구 서동",
+          "badge": "대출 가능"
+        },
+        {
+          "rank": 2,
+          "libraryName": "부산광역시립구덕도서관",
+          "address": "부산광역시 서구 동대신동",
+          "badge": "대출 중"
+        },
+        {
+          "rank": 3,
+          "libraryName": "부산광역시립명장도서관",
+          "address": "부산광역시 동래구 명장동",
+          "badge": "대출 가능"
+        },
+        {
+          "rank": 4,
+          "libraryName": "부산광역시립사하도서관",
+          "address": "부산광역시 사하구 신평동",
+          "badge": "상태 확인 필요"
+        },
+        {
+          "rank": 5,
+          "libraryName": "부산광역시립시민도서관",
+          "address": "부산광역시 부산진구 초읍동",
+          "badge": "대출 가능"
+        }
+      ]
+    },
+    {
+      "sessionId": "P02-s03",
+      "bookTitle": "구름빵",
+      "failedNotice": null,
+      "libraries": [
+        {
+          "rank": 1,
+          "libraryName": "부산광역시립시민도서관",
+          "address": "부산광역시 부산진구 초읍동",
+          "badge": "대출 가능"
+        },
+        {
+          "rank": 2,
+          "libraryName": "부산광역시립사하도서관",
+          "address": "부산광역시 사하구 신평동",
+          "badge": "대출 가능"
+        },
+        {
+          "rank": 3,
+          "libraryName": "부산도서관",
+          "address": "부산광역시 사상구 덕포동",
+          "badge": "대출 가능"
+        },
+        {
+          "rank": 4,
+          "libraryName": "부산광역시립구포도서관",
+          "address": "부산광역시 북구 구포동",
+          "badge": "대출 중"
+        },
+        {
+          "rank": 5,
+          "libraryName": "부산광역시립구덕도서관",
+          "address": "부산광역시 서구 동대신동",
+          "badge": "대출 중"
+        }
+      ]
+    },
+    {
+      "sessionId": "P02-s04",
+      "bookTitle": "2025 시나공 정보처리기사 필기",
+      "failedNotice": null,
+      "libraries": [
+        {
+          "rank": 1,
+          "libraryName": "부산광역시립사하도서관",
+          "address": "부산광역시 사하구 신평동",
+          "badge": "대출 중"
+        },
+        {
+          "rank": 2,
+          "libraryName": "부산광역시립시민도서관",
+          "address": "부산광역시 부산진구 초읍동",
+          "badge": "대출 중"
+        },
+        {
+          "rank": 3,
+          "libraryName": "부산광역시립구덕도서관",
+          "address": "부산광역시 서구 동대신동",
+          "badge": "대출 가능"
+        },
+        {
+          "rank": 4,
+          "libraryName": "부산도서관",
+          "address": "부산광역시 사상구 덕포동",
+          "badge": "대출 중"
+        }
+      ]
+    },
+    {
+      "sessionId": "P02-s05",
+      "bookTitle": "전지적 독자 시점 Part 1. 1",
+      "failedNotice": null,
+      "libraries": [
+        {
+          "rank": 1,
+          "libraryName": "부산광역시립연산도서관",
+          "address": "부산광역시 연제구 연산동",
+          "badge": "대출 가능"
+        },
+        {
+          "rank": 2,
+          "libraryName": "부산광역시립해운대도서관",
+          "address": "부산광역시 해운대구 우동",
+          "badge": "대출 중"
+        },
+        {
+          "rank": 3,
+          "libraryName": "부산광역시립시민도서관",
+          "address": "부산광역시 부산진구 초읍동",
+          "badge": "대출 중"
+        }
+      ]
+    },
+    {
+      "sessionId": "P02-s06",
+      "bookTitle": "번역의 탄생",
+      "failedNotice": "1곳의 도서관 상태를 확인하지 못했습니다. 확인된 결과를 먼저 표시합니다.",
+      "libraries": [
+        {
+          "rank": 1,
+          "libraryName": "부산광역시립구덕도서관",
+          "address": "부산광역시 서구 동대신동",
+          "badge": "대출 가능"
+        },
+        {
+          "rank": 2,
+          "libraryName": "부산광역시립시민도서관",
+          "address": "부산광역시 부산진구 초읍동",
+          "badge": "대출 중"
+        },
+        {
+          "rank": 3,
+          "libraryName": "부산도서관",
+          "address": "부산광역시 사상구 덕포동",
+          "badge": "대출 가능"
+        },
+        {
+          "rank": 4,
+          "libraryName": "부산광역시립명장도서관",
+          "address": "부산광역시 동래구 명장동",
+          "badge": "상태 확인 필요"
+        }
+      ]
+    },
+    {
+      "sessionId": "P02-s07",
+      "bookTitle": "외국인을 위한 한국어 표현 사전",
+      "failedNotice": null,
+      "libraries": [
+        {
+          "rank": 1,
+          "libraryName": "부산도서관",
+          "address": "부산광역시 사상구 덕포동",
+          "badge": "대출 가능"
+        },
+        {
+          "rank": 2,
+          "libraryName": "부산광역시립시민도서관",
+          "address": "부산광역시 부산진구 초읍동",
+          "badge": "대출 중"
+        }
+      ]
+    },
+    {
+      "sessionId": "P02-s08",
+      "bookTitle": "징비록",
+      "failedNotice": null,
+      "libraries": [
+        {
+          "rank": 1,
+          "libraryName": "부산광역시립명장도서관",
+          "address": "부산광역시 동래구 명장동",
+          "badge": "대출 중"
+        },
+        {
+          "rank": 2,
+          "libraryName": "부산광역시립연산도서관",
+          "address": "부산광역시 연제구 연산동",
+          "badge": "대출 가능"
+        },
+        {
+          "rank": 3,
+          "libraryName": "부산광역시립구덕도서관",
+          "address": "부산광역시 서구 동대신동",
+          "badge": "대출 가능"
+        },
+        {
+          "rank": 4,
+          "libraryName": "부산광역시립시민도서관",
+          "address": "부산광역시 부산진구 초읍동",
+          "badge": "대출 가능"
+        },
+        {
+          "rank": 5,
+          "libraryName": "부산광역시립부전도서관",
+          "address": "부산광역시 부산진구 부전동",
+          "badge": "대출 중"
+        }
+      ]
+    },
+    {
+      "sessionId": "P02-s09",
+      "bookTitle": "사회복지실천론",
+      "failedNotice": null,
+      "libraries": [
+        {
+          "rank": 1,
+          "libraryName": "부산광역시립시민도서관",
+          "address": "부산광역시 부산진구 초읍동",
+          "badge": "대출 가능"
+        },
+        {
+          "rank": 2,
+          "libraryName": "부산도서관",
+          "address": "부산광역시 사상구 덕포동",
+          "badge": "대출 가능"
+        },
+        {
+          "rank": 3,
+          "libraryName": "부산광역시립연산도서관",
+          "address": "부산광역시 연제구 연산동",
+          "badge": "상태 확인 필요"
+        },
+        {
+          "rank": 4,
+          "libraryName": "부산광역시립부전도서관",
+          "address": "부산광역시 부산진구 부전동",
+          "badge": "대출 중"
+        }
+      ]
+    },
+    {
+      "sessionId": "P02-s10",
+      "bookTitle": "마케팅 관리",
+      "failedNotice": null,
+      "libraries": [
+        {
+          "rank": 1,
+          "libraryName": "부산도서관",
+          "address": "부산광역시 사상구 덕포동",
+          "badge": "대출 가능"
+        },
+        {
+          "rank": 2,
+          "libraryName": "부산광역시립서동도서관",
+          "address": "부산광역시 금정구 서동",
+          "badge": "대출 중"
+        },
+        {
+          "rank": 3,
+          "libraryName": "부산광역시립시민도서관",
+          "address": "부산광역시 부산진구 초읍동",
+          "badge": "대출 중"
+        }
+      ]
+    },
+    {
+      "sessionId": "P02-s11",
+      "bookTitle": "세이노의 가르침",
+      "failedNotice": null,
+      "libraries": [
+        {
+          "rank": 1,
+          "libraryName": "부산광역시립시민도서관",
+          "address": "부산광역시 부산진구 초읍동",
+          "badge": "대출 중"
+        },
+        {
+          "rank": 2,
+          "libraryName": "부산광역시립해운대도서관",
+          "address": "부산광역시 해운대구 우동",
+          "badge": "대출 중"
+        },
+        {
+          "rank": 3,
+          "libraryName": "부산광역시립반송도서관",
+          "address": "부산광역시 해운대구 반송동",
+          "badge": "대출 중"
+        },
+        {
+          "rank": 4,
+          "libraryName": "부산광역시립연산도서관",
+          "address": "부산광역시 연제구 연산동",
+          "badge": "대출 중"
+        },
+        {
+          "rank": 5,
+          "libraryName": "부산도서관",
+          "address": "부산광역시 사상구 덕포동",
+          "badge": "상태 확인 필요"
+        }
+      ]
+    },
+    {
+      "sessionId": "P02-s12",
+      "bookTitle": "어린 왕자",
+      "failedNotice": null,
+      "libraries": [
+        {
+          "rank": 1,
+          "libraryName": "부산광역시립서동도서관",
+          "address": "부산광역시 금정구 서동",
+          "badge": "대출 가능"
+        },
+        {
+          "rank": 2,
+          "libraryName": "부산광역시립명장도서관",
+          "address": "부산광역시 동래구 명장동",
+          "badge": "대출 가능"
+        },
+        {
+          "rank": 3,
+          "libraryName": "부산광역시립시민도서관",
+          "address": "부산광역시 부산진구 초읍동",
+          "badge": "대출 가능"
+        },
+        {
+          "rank": 4,
+          "libraryName": "부산광역시립사하도서관",
+          "address": "부산광역시 사하구 신평동",
+          "badge": "상태 확인 필요"
+        },
+        {
+          "rank": 5,
+          "libraryName": "부산광역시립구덕도서관",
+          "address": "부산광역시 서구 동대신동",
+          "badge": "대출 중"
+        }
+      ]
+    }
+  ]
+}

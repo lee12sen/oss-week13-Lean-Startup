@@ -1,0 +1,3242 @@
+[
+  {
+    "sessionId": "P01-s01",
+    "personaId": "P01",
+    "userId": "P01-s01",
+    "variant": "A",
+    "scenarioId": "marketing",
+    "isbn13": "9791160781234",
+    "failedCount": 0,
+    "shown": [
+      {
+        "libraryId": "seodong",
+        "loanStatus": "borrowed"
+      },
+      {
+        "libraryId": "citizen",
+        "loanStatus": "borrowed"
+      },
+      {
+        "libraryId": "busan",
+        "loanStatus": "available"
+      }
+    ]
+  },
+  {
+    "sessionId": "P01-s02",
+    "personaId": "P01",
+    "userId": "P01-s02",
+    "variant": "B",
+    "scenarioId": "seino",
+    "isbn13": "9791168473690",
+    "failedCount": 0,
+    "shown": [
+      {
+        "libraryId": "busan",
+        "loanStatus": "unknown"
+      },
+      {
+        "libraryId": "citizen",
+        "loanStatus": "borrowed"
+      },
+      {
+        "libraryId": "haeundae",
+        "loanStatus": "borrowed"
+      },
+      {
+        "libraryId": "bansong",
+        "loanStatus": "borrowed"
+      },
+      {
+        "libraryId": "yeonsan",
+        "loanStatus": "borrowed"
+      }
+    ]
+  },
+  {
+    "sessionId": "P01-s03",
+    "personaId": "P01",
+    "userId": "P01-s03",
+    "variant": "A",
+    "scenarioId": "little-prince",
+    "isbn13": "9788932917245",
+    "failedCount": 0,
+    "shown": [
+      {
+        "libraryId": "seodong",
+        "loanStatus": "available"
+      },
+      {
+        "libraryId": "gudeok",
+        "loanStatus": "borrowed"
+      },
+      {
+        "libraryId": "myeongjang",
+        "loanStatus": "available"
+      },
+      {
+        "libraryId": "saha",
+        "loanStatus": "unknown"
+      },
+      {
+        "libraryId": "citizen",
+        "loanStatus": "available"
+      }
+    ]
+  },
+  {
+    "sessionId": "P01-s04",
+    "personaId": "P01",
+    "userId": "P01-s04",
+    "variant": "B",
+    "scenarioId": "cloud-bread",
+    "isbn13": "9788953524590",
+    "failedCount": 0,
+    "shown": [
+      {
+        "libraryId": "citizen",
+        "loanStatus": "available"
+      },
+      {
+        "libraryId": "saha",
+        "loanStatus": "available"
+      },
+      {
+        "libraryId": "busan",
+        "loanStatus": "available"
+      },
+      {
+        "libraryId": "gupo",
+        "loanStatus": "borrowed"
+      },
+      {
+        "libraryId": "gudeok",
+        "loanStatus": "borrowed"
+      }
+    ]
+  },
+  {
+    "sessionId": "P01-s05",
+    "personaId": "P01",
+    "userId": "P01-s05",
+    "variant": "A",
+    "scenarioId": "engineer-exam",
+    "isbn13": "9791140711102",
+    "failedCount": 0,
+    "shown": [
+      {
+        "libraryId": "saha",
+        "loanStatus": "borrowed"
+      },
+      {
+        "libraryId": "citizen",
+        "loanStatus": "borrowed"
+      },
+      {
+        "libraryId": "gudeok",
+        "loanStatus": "available"
+      },
+      {
+        "libraryId": "busan",
+        "loanStatus": "borrowed"
+      }
+    ]
+  },
+  {
+    "sessionId": "P01-s06",
+    "personaId": "P01",
+    "userId": "P01-s06",
+    "variant": "B",
+    "scenarioId": "omniscient-reader",
+    "isbn13": "9788934996781",
+    "failedCount": 0,
+    "shown": [
+      {
+        "libraryId": "yeonsan",
+        "loanStatus": "available"
+      },
+      {
+        "libraryId": "haeundae",
+        "loanStatus": "borrowed"
+      },
+      {
+        "libraryId": "citizen",
+        "loanStatus": "borrowed"
+      }
+    ]
+  },
+  {
+    "sessionId": "P01-s07",
+    "personaId": "P01",
+    "userId": "P01-s07",
+    "variant": "A",
+    "scenarioId": "translation",
+    "isbn13": "9788991799325",
+    "failedCount": 1,
+    "shown": [
+      {
+        "libraryId": "gudeok",
+        "loanStatus": "available"
+      },
+      {
+        "libraryId": "citizen",
+        "loanStatus": "borrowed"
+      },
+      {
+        "libraryId": "busan",
+        "loanStatus": "available"
+      },
+      {
+        "libraryId": "myeongjang",
+        "loanStatus": "unknown"
+      }
+    ]
+  },
+  {
+    "sessionId": "P01-s08",
+    "personaId": "P01",
+    "userId": "P01-s08",
+    "variant": "B",
+    "scenarioId": "korean-expressions",
+    "isbn13": "9791155192346",
+    "failedCount": 0,
+    "shown": [
+      {
+        "libraryId": "busan",
+        "loanStatus": "available"
+      },
+      {
+        "libraryId": "citizen",
+        "loanStatus": "borrowed"
+      }
+    ]
+  },
+  {
+    "sessionId": "P01-s09",
+    "personaId": "P01",
+    "userId": "P01-s09",
+    "variant": "A",
+    "scenarioId": "jingbirok",
+    "isbn13": "9788974836726",
+    "failedCount": 0,
+    "shown": [
+      {
+        "libraryId": "myeongjang",
+        "loanStatus": "borrowed"
+      },
+      {
+        "libraryId": "yeonsan",
+        "loanStatus": "available"
+      },
+      {
+        "libraryId": "gudeok",
+        "loanStatus": "available"
+      },
+      {
+        "libraryId": "citizen",
+        "loanStatus": "available"
+      },
+      {
+        "libraryId": "bujeon",
+        "loanStatus": "borrowed"
+      }
+    ]
+  },
+  {
+    "sessionId": "P01-s10",
+    "personaId": "P01",
+    "userId": "P01-s10",
+    "variant": "A",
+    "scenarioId": "social-work",
+    "isbn13": "9788930042123",
+    "failedCount": 0,
+    "shown": [
+      {
+        "libraryId": "bujeon",
+        "loanStatus": "borrowed"
+      },
+      {
+        "libraryId": "yeonsan",
+        "loanStatus": "unknown"
+      },
+      {
+        "libraryId": "citizen",
+        "loanStatus": "available"
+      },
+      {
+        "libraryId": "busan",
+        "loanStatus": "available"
+      }
+    ]
+  },
+  {
+    "sessionId": "P01-s11",
+    "personaId": "P01",
+    "userId": "P01-s11",
+    "variant": "B",
+    "scenarioId": "marketing",
+    "isbn13": "9791160781234",
+    "failedCount": 0,
+    "shown": [
+      {
+        "libraryId": "busan",
+        "loanStatus": "available"
+      },
+      {
+        "libraryId": "seodong",
+        "loanStatus": "borrowed"
+      },
+      {
+        "libraryId": "citizen",
+        "loanStatus": "borrowed"
+      }
+    ]
+  },
+  {
+    "sessionId": "P01-s12",
+    "personaId": "P01",
+    "userId": "P01-s12",
+    "variant": "A",
+    "scenarioId": "seino",
+    "isbn13": "9791168473690",
+    "failedCount": 0,
+    "shown": [
+      {
+        "libraryId": "citizen",
+        "loanStatus": "borrowed"
+      },
+      {
+        "libraryId": "haeundae",
+        "loanStatus": "borrowed"
+      },
+      {
+        "libraryId": "bansong",
+        "loanStatus": "borrowed"
+      },
+      {
+        "libraryId": "yeonsan",
+        "loanStatus": "borrowed"
+      },
+      {
+        "libraryId": "busan",
+        "loanStatus": "unknown"
+      }
+    ]
+  },
+  {
+    "sessionId": "P02-s01",
+    "personaId": "P02",
+    "userId": "P02-s01",
+    "variant": "B",
+    "scenarioId": "seino",
+    "isbn13": "9791168473690",
+    "failedCount": 0,
+    "shown": [
+      {
+        "libraryId": "busan",
+        "loanStatus": "unknown"
+      },
+      {
+        "libraryId": "citizen",
+        "loanStatus": "borrowed"
+      },
+      {
+        "libraryId": "haeundae",
+        "loanStatus": "borrowed"
+      },
+      {
+        "libraryId": "bansong",
+        "loanStatus": "borrowed"
+      },
+      {
+        "libraryId": "yeonsan",
+        "loanStatus": "borrowed"
+      }
+    ]
+  },
+  {
+    "sessionId": "P02-s02",
+    "personaId": "P02",
+    "userId": "P02-s02",
+    "variant": "A",
+    "scenarioId": "little-prince",
+    "isbn13": "9788932917245",
+    "failedCount": 0,
+    "shown": [
+      {
+        "libraryId": "seodong",
+        "loanStatus": "available"
+      },
+      {
+        "libraryId": "gudeok",
+        "loanStatus": "borrowed"
+      },
+      {
+        "libraryId": "myeongjang",
+        "loanStatus": "available"
+      },
+      {
+        "libraryId": "saha",
+        "loanStatus": "unknown"
+      },
+      {
+        "libraryId": "citizen",
+        "loanStatus": "available"
+      }
+    ]
+  },
+  {
+    "sessionId": "P02-s03",
+    "personaId": "P02",
+    "userId": "P02-s03",
+    "variant": "B",
+    "scenarioId": "cloud-bread",
+    "isbn13": "9788953524590",
+    "failedCount": 0,
+    "shown": [
+      {
+        "libraryId": "citizen",
+        "loanStatus": "available"
+      },
+      {
+        "libraryId": "saha",
+        "loanStatus": "available"
+      },
+      {
+        "libraryId": "busan",
+        "loanStatus": "available"
+      },
+      {
+        "libraryId": "gupo",
+        "loanStatus": "borrowed"
+      },
+      {
+        "libraryId": "gudeok",
+        "loanStatus": "borrowed"
+      }
+    ]
+  },
+  {
+    "sessionId": "P02-s04",
+    "personaId": "P02",
+    "userId": "P02-s04",
+    "variant": "A",
+    "scenarioId": "engineer-exam",
+    "isbn13": "9791140711102",
+    "failedCount": 0,
+    "shown": [
+      {
+        "libraryId": "saha",
+        "loanStatus": "borrowed"
+      },
+      {
+        "libraryId": "citizen",
+        "loanStatus": "borrowed"
+      },
+      {
+        "libraryId": "gudeok",
+        "loanStatus": "available"
+      },
+      {
+        "libraryId": "busan",
+        "loanStatus": "borrowed"
+      }
+    ]
+  },
+  {
+    "sessionId": "P02-s05",
+    "personaId": "P02",
+    "userId": "P02-s05",
+    "variant": "B",
+    "scenarioId": "omniscient-reader",
+    "isbn13": "9788934996781",
+    "failedCount": 0,
+    "shown": [
+      {
+        "libraryId": "yeonsan",
+        "loanStatus": "available"
+      },
+      {
+        "libraryId": "haeundae",
+        "loanStatus": "borrowed"
+      },
+      {
+        "libraryId": "citizen",
+        "loanStatus": "borrowed"
+      }
+    ]
+  },
+  {
+    "sessionId": "P02-s06",
+    "personaId": "P02",
+    "userId": "P02-s06",
+    "variant": "A",
+    "scenarioId": "translation",
+    "isbn13": "9788991799325",
+    "failedCount": 1,
+    "shown": [
+      {
+        "libraryId": "gudeok",
+        "loanStatus": "available"
+      },
+      {
+        "libraryId": "citizen",
+        "loanStatus": "borrowed"
+      },
+      {
+        "libraryId": "busan",
+        "loanStatus": "available"
+      },
+      {
+        "libraryId": "myeongjang",
+        "loanStatus": "unknown"
+      }
+    ]
+  },
+  {
+    "sessionId": "P02-s07",
+    "personaId": "P02",
+    "userId": "P02-s07",
+    "variant": "B",
+    "scenarioId": "korean-expressions",
+    "isbn13": "9791155192346",
+    "failedCount": 0,
+    "shown": [
+      {
+        "libraryId": "busan",
+        "loanStatus": "available"
+      },
+      {
+        "libraryId": "citizen",
+        "loanStatus": "borrowed"
+      }
+    ]
+  },
+  {
+    "sessionId": "P02-s08",
+    "personaId": "P02",
+    "userId": "P02-s08",
+    "variant": "A",
+    "scenarioId": "jingbirok",
+    "isbn13": "9788974836726",
+    "failedCount": 0,
+    "shown": [
+      {
+        "libraryId": "myeongjang",
+        "loanStatus": "borrowed"
+      },
+      {
+        "libraryId": "yeonsan",
+        "loanStatus": "available"
+      },
+      {
+        "libraryId": "gudeok",
+        "loanStatus": "available"
+      },
+      {
+        "libraryId": "citizen",
+        "loanStatus": "available"
+      },
+      {
+        "libraryId": "bujeon",
+        "loanStatus": "borrowed"
+      }
+    ]
+  },
+  {
+    "sessionId": "P02-s09",
+    "personaId": "P02",
+    "userId": "P02-s09",
+    "variant": "B",
+    "scenarioId": "social-work",
+    "isbn13": "9788930042123",
+    "failedCount": 0,
+    "shown": [
+      {
+        "libraryId": "citizen",
+        "loanStatus": "available"
+      },
+      {
+        "libraryId": "busan",
+        "loanStatus": "available"
+      },
+      {
+        "libraryId": "yeonsan",
+        "loanStatus": "unknown"
+      },
+      {
+        "libraryId": "bujeon",
+        "loanStatus": "borrowed"
+      }
+    ]
+  },
+  {
+    "sessionId": "P02-s10",
+    "personaId": "P02",
+    "userId": "P02-s10",
+    "variant": "B",
+    "scenarioId": "marketing",
+    "isbn13": "9791160781234",
+    "failedCount": 0,
+    "shown": [
+      {
+        "libraryId": "busan",
+        "loanStatus": "available"
+      },
+      {
+        "libraryId": "seodong",
+        "loanStatus": "borrowed"
+      },
+      {
+        "libraryId": "citizen",
+        "loanStatus": "borrowed"
+      }
+    ]
+  },
+  {
+    "sessionId": "P02-s11",
+    "personaId": "P02",
+    "userId": "P02-s11",
+    "variant": "A",
+    "scenarioId": "seino",
+    "isbn13": "9791168473690",
+    "failedCount": 0,
+    "shown": [
+      {
+        "libraryId": "citizen",
+        "loanStatus": "borrowed"
+      },
+      {
+        "libraryId": "haeundae",
+        "loanStatus": "borrowed"
+      },
+      {
+        "libraryId": "bansong",
+        "loanStatus": "borrowed"
+      },
+      {
+        "libraryId": "yeonsan",
+        "loanStatus": "borrowed"
+      },
+      {
+        "libraryId": "busan",
+        "loanStatus": "unknown"
+      }
+    ]
+  },
+  {
+    "sessionId": "P02-s12",
+    "personaId": "P02",
+    "userId": "P02-s12",
+    "variant": "B",
+    "scenarioId": "little-prince",
+    "isbn13": "9788932917245",
+    "failedCount": 0,
+    "shown": [
+      {
+        "libraryId": "seodong",
+        "loanStatus": "available"
+      },
+      {
+        "libraryId": "myeongjang",
+        "loanStatus": "available"
+      },
+      {
+        "libraryId": "citizen",
+        "loanStatus": "available"
+      },
+      {
+        "libraryId": "saha",
+        "loanStatus": "unknown"
+      },
+      {
+        "libraryId": "gudeok",
+        "loanStatus": "borrowed"
+      }
+    ]
+  },
+  {
+    "sessionId": "P03-s01",
+    "personaId": "P03",
+    "userId": "P03-s01",
+    "variant": "A",
+    "scenarioId": "little-prince",
+    "isbn13": "9788932917245",
+    "failedCount": 0,
+    "shown": [
+      {
+        "libraryId": "seodong",
+        "loanStatus": "available"
+      },
+      {
+        "libraryId": "gudeok",
+        "loanStatus": "borrowed"
+      },
+      {
+        "libraryId": "myeongjang",
+        "loanStatus": "available"
+      },
+      {
+        "libraryId": "saha",
+        "loanStatus": "unknown"
+      },
+      {
+        "libraryId": "citizen",
+        "loanStatus": "available"
+      }
+    ]
+  },
+  {
+    "sessionId": "P03-s02",
+    "personaId": "P03",
+    "userId": "P03-s02",
+    "variant": "B",
+    "scenarioId": "cloud-bread",
+    "isbn13": "9788953524590",
+    "failedCount": 0,
+    "shown": [
+      {
+        "libraryId": "citizen",
+        "loanStatus": "available"
+      },
+      {
+        "libraryId": "saha",
+        "loanStatus": "available"
+      },
+      {
+        "libraryId": "busan",
+        "loanStatus": "available"
+      },
+      {
+        "libraryId": "gupo",
+        "loanStatus": "borrowed"
+      },
+      {
+        "libraryId": "gudeok",
+        "loanStatus": "borrowed"
+      }
+    ]
+  },
+  {
+    "sessionId": "P03-s03",
+    "personaId": "P03",
+    "userId": "P03-s03",
+    "variant": "A",
+    "scenarioId": "engineer-exam",
+    "isbn13": "9791140711102",
+    "failedCount": 0,
+    "shown": [
+      {
+        "libraryId": "saha",
+        "loanStatus": "borrowed"
+      },
+      {
+        "libraryId": "citizen",
+        "loanStatus": "borrowed"
+      },
+      {
+        "libraryId": "gudeok",
+        "loanStatus": "available"
+      },
+      {
+        "libraryId": "busan",
+        "loanStatus": "borrowed"
+      }
+    ]
+  },
+  {
+    "sessionId": "P03-s04",
+    "personaId": "P03",
+    "userId": "P03-s04",
+    "variant": "B",
+    "scenarioId": "omniscient-reader",
+    "isbn13": "9788934996781",
+    "failedCount": 0,
+    "shown": [
+      {
+        "libraryId": "yeonsan",
+        "loanStatus": "available"
+      },
+      {
+        "libraryId": "haeundae",
+        "loanStatus": "borrowed"
+      },
+      {
+        "libraryId": "citizen",
+        "loanStatus": "borrowed"
+      }
+    ]
+  },
+  {
+    "sessionId": "P03-s05",
+    "personaId": "P03",
+    "userId": "P03-s05",
+    "variant": "A",
+    "scenarioId": "translation",
+    "isbn13": "9788991799325",
+    "failedCount": 1,
+    "shown": [
+      {
+        "libraryId": "gudeok",
+        "loanStatus": "available"
+      },
+      {
+        "libraryId": "citizen",
+        "loanStatus": "borrowed"
+      },
+      {
+        "libraryId": "busan",
+        "loanStatus": "available"
+      },
+      {
+        "libraryId": "myeongjang",
+        "loanStatus": "unknown"
+      }
+    ]
+  },
+  {
+    "sessionId": "P03-s06",
+    "personaId": "P03",
+    "userId": "P03-s06",
+    "variant": "B",
+    "scenarioId": "korean-expressions",
+    "isbn13": "9791155192346",
+    "failedCount": 0,
+    "shown": [
+      {
+        "libraryId": "busan",
+        "loanStatus": "available"
+      },
+      {
+        "libraryId": "citizen",
+        "loanStatus": "borrowed"
+      }
+    ]
+  },
+  {
+    "sessionId": "P03-s07",
+    "personaId": "P03",
+    "userId": "P03-s07",
+    "variant": "A",
+    "scenarioId": "jingbirok",
+    "isbn13": "9788974836726",
+    "failedCount": 0,
+    "shown": [
+      {
+        "libraryId": "myeongjang",
+        "loanStatus": "borrowed"
+      },
+      {
+        "libraryId": "yeonsan",
+        "loanStatus": "available"
+      },
+      {
+        "libraryId": "gudeok",
+        "loanStatus": "available"
+      },
+      {
+        "libraryId": "citizen",
+        "loanStatus": "available"
+      },
+      {
+        "libraryId": "bujeon",
+        "loanStatus": "borrowed"
+      }
+    ]
+  },
+  {
+    "sessionId": "P03-s08",
+    "personaId": "P03",
+    "userId": "P03-s08",
+    "variant": "B",
+    "scenarioId": "social-work",
+    "isbn13": "9788930042123",
+    "failedCount": 0,
+    "shown": [
+      {
+        "libraryId": "citizen",
+        "loanStatus": "available"
+      },
+      {
+        "libraryId": "busan",
+        "loanStatus": "available"
+      },
+      {
+        "libraryId": "yeonsan",
+        "loanStatus": "unknown"
+      },
+      {
+        "libraryId": "bujeon",
+        "loanStatus": "borrowed"
+      }
+    ]
+  },
+  {
+    "sessionId": "P03-s09",
+    "personaId": "P03",
+    "userId": "P03-s09",
+    "variant": "A",
+    "scenarioId": "marketing",
+    "isbn13": "9791160781234",
+    "failedCount": 0,
+    "shown": [
+      {
+        "libraryId": "seodong",
+        "loanStatus": "borrowed"
+      },
+      {
+        "libraryId": "citizen",
+        "loanStatus": "borrowed"
+      },
+      {
+        "libraryId": "busan",
+        "loanStatus": "available"
+      }
+    ]
+  },
+  {
+    "sessionId": "P03-s10",
+    "personaId": "P03",
+    "userId": "P03-s10",
+    "variant": "A",
+    "scenarioId": "seino",
+    "isbn13": "9791168473690",
+    "failedCount": 0,
+    "shown": [
+      {
+        "libraryId": "citizen",
+        "loanStatus": "borrowed"
+      },
+      {
+        "libraryId": "haeundae",
+        "loanStatus": "borrowed"
+      },
+      {
+        "libraryId": "bansong",
+        "loanStatus": "borrowed"
+      },
+      {
+        "libraryId": "yeonsan",
+        "loanStatus": "borrowed"
+      },
+      {
+        "libraryId": "busan",
+        "loanStatus": "unknown"
+      }
+    ]
+  },
+  {
+    "sessionId": "P03-s11",
+    "personaId": "P03",
+    "userId": "P03-s11",
+    "variant": "B",
+    "scenarioId": "little-prince",
+    "isbn13": "9788932917245",
+    "failedCount": 0,
+    "shown": [
+      {
+        "libraryId": "seodong",
+        "loanStatus": "available"
+      },
+      {
+        "libraryId": "myeongjang",
+        "loanStatus": "available"
+      },
+      {
+        "libraryId": "citizen",
+        "loanStatus": "available"
+      },
+      {
+        "libraryId": "saha",
+        "loanStatus": "unknown"
+      },
+      {
+        "libraryId": "gudeok",
+        "loanStatus": "borrowed"
+      }
+    ]
+  },
+  {
+    "sessionId": "P03-s12",
+    "personaId": "P03",
+    "userId": "P03-s12",
+    "variant": "A",
+    "scenarioId": "cloud-bread",
+    "isbn13": "9788953524590",
+    "failedCount": 0,
+    "shown": [
+      {
+        "libraryId": "gupo",
+        "loanStatus": "borrowed"
+      },
+      {
+        "libraryId": "citizen",
+        "loanStatus": "available"
+      },
+      {
+        "libraryId": "saha",
+        "loanStatus": "available"
+      },
+      {
+        "libraryId": "busan",
+        "loanStatus": "available"
+      },
+      {
+        "libraryId": "gudeok",
+        "loanStatus": "borrowed"
+      }
+    ]
+  },
+  {
+    "sessionId": "P04-s01",
+    "personaId": "P04",
+    "userId": "P04-s01",
+    "variant": "B",
+    "scenarioId": "cloud-bread",
+    "isbn13": "9788953524590",
+    "failedCount": 0,
+    "shown": [
+      {
+        "libraryId": "citizen",
+        "loanStatus": "available"
+      },
+      {
+        "libraryId": "saha",
+        "loanStatus": "available"
+      },
+      {
+        "libraryId": "busan",
+        "loanStatus": "available"
+      },
+      {
+        "libraryId": "gupo",
+        "loanStatus": "borrowed"
+      },
+      {
+        "libraryId": "gudeok",
+        "loanStatus": "borrowed"
+      }
+    ]
+  },
+  {
+    "sessionId": "P04-s02",
+    "personaId": "P04",
+    "userId": "P04-s02",
+    "variant": "A",
+    "scenarioId": "engineer-exam",
+    "isbn13": "9791140711102",
+    "failedCount": 0,
+    "shown": [
+      {
+        "libraryId": "saha",
+        "loanStatus": "borrowed"
+      },
+      {
+        "libraryId": "citizen",
+        "loanStatus": "borrowed"
+      },
+      {
+        "libraryId": "gudeok",
+        "loanStatus": "available"
+      },
+      {
+        "libraryId": "busan",
+        "loanStatus": "borrowed"
+      }
+    ]
+  },
+  {
+    "sessionId": "P04-s03",
+    "personaId": "P04",
+    "userId": "P04-s03",
+    "variant": "B",
+    "scenarioId": "omniscient-reader",
+    "isbn13": "9788934996781",
+    "failedCount": 0,
+    "shown": [
+      {
+        "libraryId": "yeonsan",
+        "loanStatus": "available"
+      },
+      {
+        "libraryId": "haeundae",
+        "loanStatus": "borrowed"
+      },
+      {
+        "libraryId": "citizen",
+        "loanStatus": "borrowed"
+      }
+    ]
+  },
+  {
+    "sessionId": "P04-s04",
+    "personaId": "P04",
+    "userId": "P04-s04",
+    "variant": "A",
+    "scenarioId": "translation",
+    "isbn13": "9788991799325",
+    "failedCount": 1,
+    "shown": [
+      {
+        "libraryId": "gudeok",
+        "loanStatus": "available"
+      },
+      {
+        "libraryId": "citizen",
+        "loanStatus": "borrowed"
+      },
+      {
+        "libraryId": "busan",
+        "loanStatus": "available"
+      },
+      {
+        "libraryId": "myeongjang",
+        "loanStatus": "unknown"
+      }
+    ]
+  },
+  {
+    "sessionId": "P04-s05",
+    "personaId": "P04",
+    "userId": "P04-s05",
+    "variant": "B",
+    "scenarioId": "korean-expressions",
+    "isbn13": "9791155192346",
+    "failedCount": 0,
+    "shown": [
+      {
+        "libraryId": "busan",
+        "loanStatus": "available"
+      },
+      {
+        "libraryId": "citizen",
+        "loanStatus": "borrowed"
+      }
+    ]
+  },
+  {
+    "sessionId": "P04-s06",
+    "personaId": "P04",
+    "userId": "P04-s06",
+    "variant": "A",
+    "scenarioId": "jingbirok",
+    "isbn13": "9788974836726",
+    "failedCount": 0,
+    "shown": [
+      {
+        "libraryId": "myeongjang",
+        "loanStatus": "borrowed"
+      },
+      {
+        "libraryId": "yeonsan",
+        "loanStatus": "available"
+      },
+      {
+        "libraryId": "gudeok",
+        "loanStatus": "available"
+      },
+      {
+        "libraryId": "citizen",
+        "loanStatus": "available"
+      },
+      {
+        "libraryId": "bujeon",
+        "loanStatus": "borrowed"
+      }
+    ]
+  },
+  {
+    "sessionId": "P04-s07",
+    "personaId": "P04",
+    "userId": "P04-s07",
+    "variant": "B",
+    "scenarioId": "social-work",
+    "isbn13": "9788930042123",
+    "failedCount": 0,
+    "shown": [
+      {
+        "libraryId": "citizen",
+        "loanStatus": "available"
+      },
+      {
+        "libraryId": "busan",
+        "loanStatus": "available"
+      },
+      {
+        "libraryId": "yeonsan",
+        "loanStatus": "unknown"
+      },
+      {
+        "libraryId": "bujeon",
+        "loanStatus": "borrowed"
+      }
+    ]
+  },
+  {
+    "sessionId": "P04-s08",
+    "personaId": "P04",
+    "userId": "P04-s08",
+    "variant": "A",
+    "scenarioId": "marketing",
+    "isbn13": "9791160781234",
+    "failedCount": 0,
+    "shown": [
+      {
+        "libraryId": "seodong",
+        "loanStatus": "borrowed"
+      },
+      {
+        "libraryId": "citizen",
+        "loanStatus": "borrowed"
+      },
+      {
+        "libraryId": "busan",
+        "loanStatus": "available"
+      }
+    ]
+  },
+  {
+    "sessionId": "P04-s09",
+    "personaId": "P04",
+    "userId": "P04-s09",
+    "variant": "B",
+    "scenarioId": "seino",
+    "isbn13": "9791168473690",
+    "failedCount": 0,
+    "shown": [
+      {
+        "libraryId": "busan",
+        "loanStatus": "unknown"
+      },
+      {
+        "libraryId": "citizen",
+        "loanStatus": "borrowed"
+      },
+      {
+        "libraryId": "haeundae",
+        "loanStatus": "borrowed"
+      },
+      {
+        "libraryId": "bansong",
+        "loanStatus": "borrowed"
+      },
+      {
+        "libraryId": "yeonsan",
+        "loanStatus": "borrowed"
+      }
+    ]
+  },
+  {
+    "sessionId": "P04-s10",
+    "personaId": "P04",
+    "userId": "P04-s10",
+    "variant": "B",
+    "scenarioId": "little-prince",
+    "isbn13": "9788932917245",
+    "failedCount": 0,
+    "shown": [
+      {
+        "libraryId": "seodong",
+        "loanStatus": "available"
+      },
+      {
+        "libraryId": "myeongjang",
+        "loanStatus": "available"
+      },
+      {
+        "libraryId": "citizen",
+        "loanStatus": "available"
+      },
+      {
+        "libraryId": "saha",
+        "loanStatus": "unknown"
+      },
+      {
+        "libraryId": "gudeok",
+        "loanStatus": "borrowed"
+      }
+    ]
+  },
+  {
+    "sessionId": "P04-s11",
+    "personaId": "P04",
+    "userId": "P04-s11",
+    "variant": "A",
+    "scenarioId": "cloud-bread",
+    "isbn13": "9788953524590",
+    "failedCount": 0,
+    "shown": [
+      {
+        "libraryId": "gupo",
+        "loanStatus": "borrowed"
+      },
+      {
+        "libraryId": "citizen",
+        "loanStatus": "available"
+      },
+      {
+        "libraryId": "saha",
+        "loanStatus": "available"
+      },
+      {
+        "libraryId": "busan",
+        "loanStatus": "available"
+      },
+      {
+        "libraryId": "gudeok",
+        "loanStatus": "borrowed"
+      }
+    ]
+  },
+  {
+    "sessionId": "P04-s12",
+    "personaId": "P04",
+    "userId": "P04-s12",
+    "variant": "B",
+    "scenarioId": "engineer-exam",
+    "isbn13": "9791140711102",
+    "failedCount": 0,
+    "shown": [
+      {
+        "libraryId": "gudeok",
+        "loanStatus": "available"
+      },
+      {
+        "libraryId": "saha",
+        "loanStatus": "borrowed"
+      },
+      {
+        "libraryId": "citizen",
+        "loanStatus": "borrowed"
+      },
+      {
+        "libraryId": "busan",
+        "loanStatus": "borrowed"
+      }
+    ]
+  },
+  {
+    "sessionId": "P05-s01",
+    "personaId": "P05",
+    "userId": "P05-s01",
+    "variant": "A",
+    "scenarioId": "engineer-exam",
+    "isbn13": "9791140711102",
+    "failedCount": 0,
+    "shown": [
+      {
+        "libraryId": "saha",
+        "loanStatus": "borrowed"
+      },
+      {
+        "libraryId": "citizen",
+        "loanStatus": "borrowed"
+      },
+      {
+        "libraryId": "gudeok",
+        "loanStatus": "available"
+      },
+      {
+        "libraryId": "busan",
+        "loanStatus": "borrowed"
+      }
+    ]
+  },
+  {
+    "sessionId": "P05-s02",
+    "personaId": "P05",
+    "userId": "P05-s02",
+    "variant": "B",
+    "scenarioId": "omniscient-reader",
+    "isbn13": "9788934996781",
+    "failedCount": 0,
+    "shown": [
+      {
+        "libraryId": "yeonsan",
+        "loanStatus": "available"
+      },
+      {
+        "libraryId": "haeundae",
+        "loanStatus": "borrowed"
+      },
+      {
+        "libraryId": "citizen",
+        "loanStatus": "borrowed"
+      }
+    ]
+  },
+  {
+    "sessionId": "P05-s03",
+    "personaId": "P05",
+    "userId": "P05-s03",
+    "variant": "A",
+    "scenarioId": "translation",
+    "isbn13": "9788991799325",
+    "failedCount": 1,
+    "shown": [
+      {
+        "libraryId": "gudeok",
+        "loanStatus": "available"
+      },
+      {
+        "libraryId": "citizen",
+        "loanStatus": "borrowed"
+      },
+      {
+        "libraryId": "busan",
+        "loanStatus": "available"
+      },
+      {
+        "libraryId": "myeongjang",
+        "loanStatus": "unknown"
+      }
+    ]
+  },
+  {
+    "sessionId": "P05-s04",
+    "personaId": "P05",
+    "userId": "P05-s04",
+    "variant": "B",
+    "scenarioId": "korean-expressions",
+    "isbn13": "9791155192346",
+    "failedCount": 0,
+    "shown": [
+      {
+        "libraryId": "busan",
+        "loanStatus": "available"
+      },
+      {
+        "libraryId": "citizen",
+        "loanStatus": "borrowed"
+      }
+    ]
+  },
+  {
+    "sessionId": "P05-s05",
+    "personaId": "P05",
+    "userId": "P05-s05",
+    "variant": "A",
+    "scenarioId": "jingbirok",
+    "isbn13": "9788974836726",
+    "failedCount": 0,
+    "shown": [
+      {
+        "libraryId": "myeongjang",
+        "loanStatus": "borrowed"
+      },
+      {
+        "libraryId": "yeonsan",
+        "loanStatus": "available"
+      },
+      {
+        "libraryId": "gudeok",
+        "loanStatus": "available"
+      },
+      {
+        "libraryId": "citizen",
+        "loanStatus": "available"
+      },
+      {
+        "libraryId": "bujeon",
+        "loanStatus": "borrowed"
+      }
+    ]
+  },
+  {
+    "sessionId": "P05-s06",
+    "personaId": "P05",
+    "userId": "P05-s06",
+    "variant": "B",
+    "scenarioId": "social-work",
+    "isbn13": "9788930042123",
+    "failedCount": 0,
+    "shown": [
+      {
+        "libraryId": "citizen",
+        "loanStatus": "available"
+      },
+      {
+        "libraryId": "busan",
+        "loanStatus": "available"
+      },
+      {
+        "libraryId": "yeonsan",
+        "loanStatus": "unknown"
+      },
+      {
+        "libraryId": "bujeon",
+        "loanStatus": "borrowed"
+      }
+    ]
+  },
+  {
+    "sessionId": "P05-s07",
+    "personaId": "P05",
+    "userId": "P05-s07",
+    "variant": "A",
+    "scenarioId": "marketing",
+    "isbn13": "9791160781234",
+    "failedCount": 0,
+    "shown": [
+      {
+        "libraryId": "seodong",
+        "loanStatus": "borrowed"
+      },
+      {
+        "libraryId": "citizen",
+        "loanStatus": "borrowed"
+      },
+      {
+        "libraryId": "busan",
+        "loanStatus": "available"
+      }
+    ]
+  },
+  {
+    "sessionId": "P05-s08",
+    "personaId": "P05",
+    "userId": "P05-s08",
+    "variant": "B",
+    "scenarioId": "seino",
+    "isbn13": "9791168473690",
+    "failedCount": 0,
+    "shown": [
+      {
+        "libraryId": "busan",
+        "loanStatus": "unknown"
+      },
+      {
+        "libraryId": "citizen",
+        "loanStatus": "borrowed"
+      },
+      {
+        "libraryId": "haeundae",
+        "loanStatus": "borrowed"
+      },
+      {
+        "libraryId": "bansong",
+        "loanStatus": "borrowed"
+      },
+      {
+        "libraryId": "yeonsan",
+        "loanStatus": "borrowed"
+      }
+    ]
+  },
+  {
+    "sessionId": "P05-s09",
+    "personaId": "P05",
+    "userId": "P05-s09",
+    "variant": "A",
+    "scenarioId": "little-prince",
+    "isbn13": "9788932917245",
+    "failedCount": 0,
+    "shown": [
+      {
+        "libraryId": "seodong",
+        "loanStatus": "available"
+      },
+      {
+        "libraryId": "gudeok",
+        "loanStatus": "borrowed"
+      },
+      {
+        "libraryId": "myeongjang",
+        "loanStatus": "available"
+      },
+      {
+        "libraryId": "saha",
+        "loanStatus": "unknown"
+      },
+      {
+        "libraryId": "citizen",
+        "loanStatus": "available"
+      }
+    ]
+  },
+  {
+    "sessionId": "P05-s10",
+    "personaId": "P05",
+    "userId": "P05-s10",
+    "variant": "A",
+    "scenarioId": "cloud-bread",
+    "isbn13": "9788953524590",
+    "failedCount": 0,
+    "shown": [
+      {
+        "libraryId": "gupo",
+        "loanStatus": "borrowed"
+      },
+      {
+        "libraryId": "citizen",
+        "loanStatus": "available"
+      },
+      {
+        "libraryId": "saha",
+        "loanStatus": "available"
+      },
+      {
+        "libraryId": "busan",
+        "loanStatus": "available"
+      },
+      {
+        "libraryId": "gudeok",
+        "loanStatus": "borrowed"
+      }
+    ]
+  },
+  {
+    "sessionId": "P05-s11",
+    "personaId": "P05",
+    "userId": "P05-s11",
+    "variant": "B",
+    "scenarioId": "engineer-exam",
+    "isbn13": "9791140711102",
+    "failedCount": 0,
+    "shown": [
+      {
+        "libraryId": "gudeok",
+        "loanStatus": "available"
+      },
+      {
+        "libraryId": "saha",
+        "loanStatus": "borrowed"
+      },
+      {
+        "libraryId": "citizen",
+        "loanStatus": "borrowed"
+      },
+      {
+        "libraryId": "busan",
+        "loanStatus": "borrowed"
+      }
+    ]
+  },
+  {
+    "sessionId": "P05-s12",
+    "personaId": "P05",
+    "userId": "P05-s12",
+    "variant": "A",
+    "scenarioId": "omniscient-reader",
+    "isbn13": "9788934996781",
+    "failedCount": 0,
+    "shown": [
+      {
+        "libraryId": "haeundae",
+        "loanStatus": "borrowed"
+      },
+      {
+        "libraryId": "yeonsan",
+        "loanStatus": "available"
+      },
+      {
+        "libraryId": "citizen",
+        "loanStatus": "borrowed"
+      }
+    ]
+  },
+  {
+    "sessionId": "P06-s01",
+    "personaId": "P06",
+    "userId": "P06-s01",
+    "variant": "B",
+    "scenarioId": "omniscient-reader",
+    "isbn13": "9788934996781",
+    "failedCount": 0,
+    "shown": [
+      {
+        "libraryId": "yeonsan",
+        "loanStatus": "available"
+      },
+      {
+        "libraryId": "haeundae",
+        "loanStatus": "borrowed"
+      },
+      {
+        "libraryId": "citizen",
+        "loanStatus": "borrowed"
+      }
+    ]
+  },
+  {
+    "sessionId": "P06-s02",
+    "personaId": "P06",
+    "userId": "P06-s02",
+    "variant": "A",
+    "scenarioId": "translation",
+    "isbn13": "9788991799325",
+    "failedCount": 1,
+    "shown": [
+      {
+        "libraryId": "gudeok",
+        "loanStatus": "available"
+      },
+      {
+        "libraryId": "citizen",
+        "loanStatus": "borrowed"
+      },
+      {
+        "libraryId": "busan",
+        "loanStatus": "available"
+      },
+      {
+        "libraryId": "myeongjang",
+        "loanStatus": "unknown"
+      }
+    ]
+  },
+  {
+    "sessionId": "P06-s03",
+    "personaId": "P06",
+    "userId": "P06-s03",
+    "variant": "B",
+    "scenarioId": "korean-expressions",
+    "isbn13": "9791155192346",
+    "failedCount": 0,
+    "shown": [
+      {
+        "libraryId": "busan",
+        "loanStatus": "available"
+      },
+      {
+        "libraryId": "citizen",
+        "loanStatus": "borrowed"
+      }
+    ]
+  },
+  {
+    "sessionId": "P06-s04",
+    "personaId": "P06",
+    "userId": "P06-s04",
+    "variant": "A",
+    "scenarioId": "jingbirok",
+    "isbn13": "9788974836726",
+    "failedCount": 0,
+    "shown": [
+      {
+        "libraryId": "myeongjang",
+        "loanStatus": "borrowed"
+      },
+      {
+        "libraryId": "yeonsan",
+        "loanStatus": "available"
+      },
+      {
+        "libraryId": "gudeok",
+        "loanStatus": "available"
+      },
+      {
+        "libraryId": "citizen",
+        "loanStatus": "available"
+      },
+      {
+        "libraryId": "bujeon",
+        "loanStatus": "borrowed"
+      }
+    ]
+  },
+  {
+    "sessionId": "P06-s05",
+    "personaId": "P06",
+    "userId": "P06-s05",
+    "variant": "B",
+    "scenarioId": "social-work",
+    "isbn13": "9788930042123",
+    "failedCount": 0,
+    "shown": [
+      {
+        "libraryId": "citizen",
+        "loanStatus": "available"
+      },
+      {
+        "libraryId": "busan",
+        "loanStatus": "available"
+      },
+      {
+        "libraryId": "yeonsan",
+        "loanStatus": "unknown"
+      },
+      {
+        "libraryId": "bujeon",
+        "loanStatus": "borrowed"
+      }
+    ]
+  },
+  {
+    "sessionId": "P06-s06",
+    "personaId": "P06",
+    "userId": "P06-s06",
+    "variant": "A",
+    "scenarioId": "marketing",
+    "isbn13": "9791160781234",
+    "failedCount": 0,
+    "shown": [
+      {
+        "libraryId": "seodong",
+        "loanStatus": "borrowed"
+      },
+      {
+        "libraryId": "citizen",
+        "loanStatus": "borrowed"
+      },
+      {
+        "libraryId": "busan",
+        "loanStatus": "available"
+      }
+    ]
+  },
+  {
+    "sessionId": "P06-s07",
+    "personaId": "P06",
+    "userId": "P06-s07",
+    "variant": "B",
+    "scenarioId": "seino",
+    "isbn13": "9791168473690",
+    "failedCount": 0,
+    "shown": [
+      {
+        "libraryId": "busan",
+        "loanStatus": "unknown"
+      },
+      {
+        "libraryId": "citizen",
+        "loanStatus": "borrowed"
+      },
+      {
+        "libraryId": "haeundae",
+        "loanStatus": "borrowed"
+      },
+      {
+        "libraryId": "bansong",
+        "loanStatus": "borrowed"
+      },
+      {
+        "libraryId": "yeonsan",
+        "loanStatus": "borrowed"
+      }
+    ]
+  },
+  {
+    "sessionId": "P06-s08",
+    "personaId": "P06",
+    "userId": "P06-s08",
+    "variant": "A",
+    "scenarioId": "little-prince",
+    "isbn13": "9788932917245",
+    "failedCount": 0,
+    "shown": [
+      {
+        "libraryId": "seodong",
+        "loanStatus": "available"
+      },
+      {
+        "libraryId": "gudeok",
+        "loanStatus": "borrowed"
+      },
+      {
+        "libraryId": "myeongjang",
+        "loanStatus": "available"
+      },
+      {
+        "libraryId": "saha",
+        "loanStatus": "unknown"
+      },
+      {
+        "libraryId": "citizen",
+        "loanStatus": "available"
+      }
+    ]
+  },
+  {
+    "sessionId": "P06-s09",
+    "personaId": "P06",
+    "userId": "P06-s09",
+    "variant": "B",
+    "scenarioId": "cloud-bread",
+    "isbn13": "9788953524590",
+    "failedCount": 0,
+    "shown": [
+      {
+        "libraryId": "citizen",
+        "loanStatus": "available"
+      },
+      {
+        "libraryId": "saha",
+        "loanStatus": "available"
+      },
+      {
+        "libraryId": "busan",
+        "loanStatus": "available"
+      },
+      {
+        "libraryId": "gupo",
+        "loanStatus": "borrowed"
+      },
+      {
+        "libraryId": "gudeok",
+        "loanStatus": "borrowed"
+      }
+    ]
+  },
+  {
+    "sessionId": "P06-s10",
+    "personaId": "P06",
+    "userId": "P06-s10",
+    "variant": "B",
+    "scenarioId": "engineer-exam",
+    "isbn13": "9791140711102",
+    "failedCount": 0,
+    "shown": [
+      {
+        "libraryId": "gudeok",
+        "loanStatus": "available"
+      },
+      {
+        "libraryId": "saha",
+        "loanStatus": "borrowed"
+      },
+      {
+        "libraryId": "citizen",
+        "loanStatus": "borrowed"
+      },
+      {
+        "libraryId": "busan",
+        "loanStatus": "borrowed"
+      }
+    ]
+  },
+  {
+    "sessionId": "P06-s11",
+    "personaId": "P06",
+    "userId": "P06-s11",
+    "variant": "A",
+    "scenarioId": "omniscient-reader",
+    "isbn13": "9788934996781",
+    "failedCount": 0,
+    "shown": [
+      {
+        "libraryId": "haeundae",
+        "loanStatus": "borrowed"
+      },
+      {
+        "libraryId": "yeonsan",
+        "loanStatus": "available"
+      },
+      {
+        "libraryId": "citizen",
+        "loanStatus": "borrowed"
+      }
+    ]
+  },
+  {
+    "sessionId": "P06-s12",
+    "personaId": "P06",
+    "userId": "P06-s12",
+    "variant": "B",
+    "scenarioId": "translation",
+    "isbn13": "9788991799325",
+    "failedCount": 1,
+    "shown": [
+      {
+        "libraryId": "gudeok",
+        "loanStatus": "available"
+      },
+      {
+        "libraryId": "busan",
+        "loanStatus": "available"
+      },
+      {
+        "libraryId": "myeongjang",
+        "loanStatus": "unknown"
+      },
+      {
+        "libraryId": "citizen",
+        "loanStatus": "borrowed"
+      }
+    ]
+  },
+  {
+    "sessionId": "P07-s01",
+    "personaId": "P07",
+    "userId": "P07-s01",
+    "variant": "A",
+    "scenarioId": "translation",
+    "isbn13": "9788991799325",
+    "failedCount": 1,
+    "shown": [
+      {
+        "libraryId": "gudeok",
+        "loanStatus": "available"
+      },
+      {
+        "libraryId": "citizen",
+        "loanStatus": "borrowed"
+      },
+      {
+        "libraryId": "busan",
+        "loanStatus": "available"
+      },
+      {
+        "libraryId": "myeongjang",
+        "loanStatus": "unknown"
+      }
+    ]
+  },
+  {
+    "sessionId": "P07-s02",
+    "personaId": "P07",
+    "userId": "P07-s02",
+    "variant": "B",
+    "scenarioId": "korean-expressions",
+    "isbn13": "9791155192346",
+    "failedCount": 0,
+    "shown": [
+      {
+        "libraryId": "busan",
+        "loanStatus": "available"
+      },
+      {
+        "libraryId": "citizen",
+        "loanStatus": "borrowed"
+      }
+    ]
+  },
+  {
+    "sessionId": "P07-s03",
+    "personaId": "P07",
+    "userId": "P07-s03",
+    "variant": "A",
+    "scenarioId": "jingbirok",
+    "isbn13": "9788974836726",
+    "failedCount": 0,
+    "shown": [
+      {
+        "libraryId": "myeongjang",
+        "loanStatus": "borrowed"
+      },
+      {
+        "libraryId": "yeonsan",
+        "loanStatus": "available"
+      },
+      {
+        "libraryId": "gudeok",
+        "loanStatus": "available"
+      },
+      {
+        "libraryId": "citizen",
+        "loanStatus": "available"
+      },
+      {
+        "libraryId": "bujeon",
+        "loanStatus": "borrowed"
+      }
+    ]
+  },
+  {
+    "sessionId": "P07-s04",
+    "personaId": "P07",
+    "userId": "P07-s04",
+    "variant": "B",
+    "scenarioId": "social-work",
+    "isbn13": "9788930042123",
+    "failedCount": 0,
+    "shown": [
+      {
+        "libraryId": "citizen",
+        "loanStatus": "available"
+      },
+      {
+        "libraryId": "busan",
+        "loanStatus": "available"
+      },
+      {
+        "libraryId": "yeonsan",
+        "loanStatus": "unknown"
+      },
+      {
+        "libraryId": "bujeon",
+        "loanStatus": "borrowed"
+      }
+    ]
+  },
+  {
+    "sessionId": "P07-s05",
+    "personaId": "P07",
+    "userId": "P07-s05",
+    "variant": "A",
+    "scenarioId": "marketing",
+    "isbn13": "9791160781234",
+    "failedCount": 0,
+    "shown": [
+      {
+        "libraryId": "seodong",
+        "loanStatus": "borrowed"
+      },
+      {
+        "libraryId": "citizen",
+        "loanStatus": "borrowed"
+      },
+      {
+        "libraryId": "busan",
+        "loanStatus": "available"
+      }
+    ]
+  },
+  {
+    "sessionId": "P07-s06",
+    "personaId": "P07",
+    "userId": "P07-s06",
+    "variant": "B",
+    "scenarioId": "seino",
+    "isbn13": "9791168473690",
+    "failedCount": 0,
+    "shown": [
+      {
+        "libraryId": "busan",
+        "loanStatus": "unknown"
+      },
+      {
+        "libraryId": "citizen",
+        "loanStatus": "borrowed"
+      },
+      {
+        "libraryId": "haeundae",
+        "loanStatus": "borrowed"
+      },
+      {
+        "libraryId": "bansong",
+        "loanStatus": "borrowed"
+      },
+      {
+        "libraryId": "yeonsan",
+        "loanStatus": "borrowed"
+      }
+    ]
+  },
+  {
+    "sessionId": "P07-s07",
+    "personaId": "P07",
+    "userId": "P07-s07",
+    "variant": "A",
+    "scenarioId": "little-prince",
+    "isbn13": "9788932917245",
+    "failedCount": 0,
+    "shown": [
+      {
+        "libraryId": "seodong",
+        "loanStatus": "available"
+      },
+      {
+        "libraryId": "gudeok",
+        "loanStatus": "borrowed"
+      },
+      {
+        "libraryId": "myeongjang",
+        "loanStatus": "available"
+      },
+      {
+        "libraryId": "saha",
+        "loanStatus": "unknown"
+      },
+      {
+        "libraryId": "citizen",
+        "loanStatus": "available"
+      }
+    ]
+  },
+  {
+    "sessionId": "P07-s08",
+    "personaId": "P07",
+    "userId": "P07-s08",
+    "variant": "B",
+    "scenarioId": "cloud-bread",
+    "isbn13": "9788953524590",
+    "failedCount": 0,
+    "shown": [
+      {
+        "libraryId": "citizen",
+        "loanStatus": "available"
+      },
+      {
+        "libraryId": "saha",
+        "loanStatus": "available"
+      },
+      {
+        "libraryId": "busan",
+        "loanStatus": "available"
+      },
+      {
+        "libraryId": "gupo",
+        "loanStatus": "borrowed"
+      },
+      {
+        "libraryId": "gudeok",
+        "loanStatus": "borrowed"
+      }
+    ]
+  },
+  {
+    "sessionId": "P07-s09",
+    "personaId": "P07",
+    "userId": "P07-s09",
+    "variant": "A",
+    "scenarioId": "engineer-exam",
+    "isbn13": "9791140711102",
+    "failedCount": 0,
+    "shown": [
+      {
+        "libraryId": "saha",
+        "loanStatus": "borrowed"
+      },
+      {
+        "libraryId": "citizen",
+        "loanStatus": "borrowed"
+      },
+      {
+        "libraryId": "gudeok",
+        "loanStatus": "available"
+      },
+      {
+        "libraryId": "busan",
+        "loanStatus": "borrowed"
+      }
+    ]
+  },
+  {
+    "sessionId": "P07-s10",
+    "personaId": "P07",
+    "userId": "P07-s10",
+    "variant": "A",
+    "scenarioId": "omniscient-reader",
+    "isbn13": "9788934996781",
+    "failedCount": 0,
+    "shown": [
+      {
+        "libraryId": "haeundae",
+        "loanStatus": "borrowed"
+      },
+      {
+        "libraryId": "yeonsan",
+        "loanStatus": "available"
+      },
+      {
+        "libraryId": "citizen",
+        "loanStatus": "borrowed"
+      }
+    ]
+  },
+  {
+    "sessionId": "P07-s11",
+    "personaId": "P07",
+    "userId": "P07-s11",
+    "variant": "B",
+    "scenarioId": "translation",
+    "isbn13": "9788991799325",
+    "failedCount": 1,
+    "shown": [
+      {
+        "libraryId": "gudeok",
+        "loanStatus": "available"
+      },
+      {
+        "libraryId": "busan",
+        "loanStatus": "available"
+      },
+      {
+        "libraryId": "myeongjang",
+        "loanStatus": "unknown"
+      },
+      {
+        "libraryId": "citizen",
+        "loanStatus": "borrowed"
+      }
+    ]
+  },
+  {
+    "sessionId": "P07-s12",
+    "personaId": "P07",
+    "userId": "P07-s12",
+    "variant": "A",
+    "scenarioId": "korean-expressions",
+    "isbn13": "9791155192346",
+    "failedCount": 0,
+    "shown": [
+      {
+        "libraryId": "citizen",
+        "loanStatus": "borrowed"
+      },
+      {
+        "libraryId": "busan",
+        "loanStatus": "available"
+      }
+    ]
+  },
+  {
+    "sessionId": "P08-s01",
+    "personaId": "P08",
+    "userId": "P08-s01",
+    "variant": "B",
+    "scenarioId": "korean-expressions",
+    "isbn13": "9791155192346",
+    "failedCount": 0,
+    "shown": [
+      {
+        "libraryId": "busan",
+        "loanStatus": "available"
+      },
+      {
+        "libraryId": "citizen",
+        "loanStatus": "borrowed"
+      }
+    ]
+  },
+  {
+    "sessionId": "P08-s02",
+    "personaId": "P08",
+    "userId": "P08-s02",
+    "variant": "A",
+    "scenarioId": "jingbirok",
+    "isbn13": "9788974836726",
+    "failedCount": 0,
+    "shown": [
+      {
+        "libraryId": "myeongjang",
+        "loanStatus": "borrowed"
+      },
+      {
+        "libraryId": "yeonsan",
+        "loanStatus": "available"
+      },
+      {
+        "libraryId": "gudeok",
+        "loanStatus": "available"
+      },
+      {
+        "libraryId": "citizen",
+        "loanStatus": "available"
+      },
+      {
+        "libraryId": "bujeon",
+        "loanStatus": "borrowed"
+      }
+    ]
+  },
+  {
+    "sessionId": "P08-s03",
+    "personaId": "P08",
+    "userId": "P08-s03",
+    "variant": "B",
+    "scenarioId": "social-work",
+    "isbn13": "9788930042123",
+    "failedCount": 0,
+    "shown": [
+      {
+        "libraryId": "citizen",
+        "loanStatus": "available"
+      },
+      {
+        "libraryId": "busan",
+        "loanStatus": "available"
+      },
+      {
+        "libraryId": "yeonsan",
+        "loanStatus": "unknown"
+      },
+      {
+        "libraryId": "bujeon",
+        "loanStatus": "borrowed"
+      }
+    ]
+  },
+  {
+    "sessionId": "P08-s04",
+    "personaId": "P08",
+    "userId": "P08-s04",
+    "variant": "A",
+    "scenarioId": "marketing",
+    "isbn13": "9791160781234",
+    "failedCount": 0,
+    "shown": [
+      {
+        "libraryId": "seodong",
+        "loanStatus": "borrowed"
+      },
+      {
+        "libraryId": "citizen",
+        "loanStatus": "borrowed"
+      },
+      {
+        "libraryId": "busan",
+        "loanStatus": "available"
+      }
+    ]
+  },
+  {
+    "sessionId": "P08-s05",
+    "personaId": "P08",
+    "userId": "P08-s05",
+    "variant": "B",
+    "scenarioId": "seino",
+    "isbn13": "9791168473690",
+    "failedCount": 0,
+    "shown": [
+      {
+        "libraryId": "busan",
+        "loanStatus": "unknown"
+      },
+      {
+        "libraryId": "citizen",
+        "loanStatus": "borrowed"
+      },
+      {
+        "libraryId": "haeundae",
+        "loanStatus": "borrowed"
+      },
+      {
+        "libraryId": "bansong",
+        "loanStatus": "borrowed"
+      },
+      {
+        "libraryId": "yeonsan",
+        "loanStatus": "borrowed"
+      }
+    ]
+  },
+  {
+    "sessionId": "P08-s06",
+    "personaId": "P08",
+    "userId": "P08-s06",
+    "variant": "A",
+    "scenarioId": "little-prince",
+    "isbn13": "9788932917245",
+    "failedCount": 0,
+    "shown": [
+      {
+        "libraryId": "seodong",
+        "loanStatus": "available"
+      },
+      {
+        "libraryId": "gudeok",
+        "loanStatus": "borrowed"
+      },
+      {
+        "libraryId": "myeongjang",
+        "loanStatus": "available"
+      },
+      {
+        "libraryId": "saha",
+        "loanStatus": "unknown"
+      },
+      {
+        "libraryId": "citizen",
+        "loanStatus": "available"
+      }
+    ]
+  },
+  {
+    "sessionId": "P08-s07",
+    "personaId": "P08",
+    "userId": "P08-s07",
+    "variant": "B",
+    "scenarioId": "cloud-bread",
+    "isbn13": "9788953524590",
+    "failedCount": 0,
+    "shown": [
+      {
+        "libraryId": "citizen",
+        "loanStatus": "available"
+      },
+      {
+        "libraryId": "saha",
+        "loanStatus": "available"
+      },
+      {
+        "libraryId": "busan",
+        "loanStatus": "available"
+      },
+      {
+        "libraryId": "gupo",
+        "loanStatus": "borrowed"
+      },
+      {
+        "libraryId": "gudeok",
+        "loanStatus": "borrowed"
+      }
+    ]
+  },
+  {
+    "sessionId": "P08-s08",
+    "personaId": "P08",
+    "userId": "P08-s08",
+    "variant": "A",
+    "scenarioId": "engineer-exam",
+    "isbn13": "9791140711102",
+    "failedCount": 0,
+    "shown": [
+      {
+        "libraryId": "saha",
+        "loanStatus": "borrowed"
+      },
+      {
+        "libraryId": "citizen",
+        "loanStatus": "borrowed"
+      },
+      {
+        "libraryId": "gudeok",
+        "loanStatus": "available"
+      },
+      {
+        "libraryId": "busan",
+        "loanStatus": "borrowed"
+      }
+    ]
+  },
+  {
+    "sessionId": "P08-s09",
+    "personaId": "P08",
+    "userId": "P08-s09",
+    "variant": "B",
+    "scenarioId": "omniscient-reader",
+    "isbn13": "9788934996781",
+    "failedCount": 0,
+    "shown": [
+      {
+        "libraryId": "yeonsan",
+        "loanStatus": "available"
+      },
+      {
+        "libraryId": "haeundae",
+        "loanStatus": "borrowed"
+      },
+      {
+        "libraryId": "citizen",
+        "loanStatus": "borrowed"
+      }
+    ]
+  },
+  {
+    "sessionId": "P08-s10",
+    "personaId": "P08",
+    "userId": "P08-s10",
+    "variant": "B",
+    "scenarioId": "translation",
+    "isbn13": "9788991799325",
+    "failedCount": 1,
+    "shown": [
+      {
+        "libraryId": "gudeok",
+        "loanStatus": "available"
+      },
+      {
+        "libraryId": "busan",
+        "loanStatus": "available"
+      },
+      {
+        "libraryId": "myeongjang",
+        "loanStatus": "unknown"
+      },
+      {
+        "libraryId": "citizen",
+        "loanStatus": "borrowed"
+      }
+    ]
+  },
+  {
+    "sessionId": "P08-s11",
+    "personaId": "P08",
+    "userId": "P08-s11",
+    "variant": "A",
+    "scenarioId": "korean-expressions",
+    "isbn13": "9791155192346",
+    "failedCount": 0,
+    "shown": [
+      {
+        "libraryId": "citizen",
+        "loanStatus": "borrowed"
+      },
+      {
+        "libraryId": "busan",
+        "loanStatus": "available"
+      }
+    ]
+  },
+  {
+    "sessionId": "P08-s12",
+    "personaId": "P08",
+    "userId": "P08-s12",
+    "variant": "B",
+    "scenarioId": "jingbirok",
+    "isbn13": "9788974836726",
+    "failedCount": 0,
+    "shown": [
+      {
+        "libraryId": "yeonsan",
+        "loanStatus": "available"
+      },
+      {
+        "libraryId": "gudeok",
+        "loanStatus": "available"
+      },
+      {
+        "libraryId": "citizen",
+        "loanStatus": "available"
+      },
+      {
+        "libraryId": "myeongjang",
+        "loanStatus": "borrowed"
+      },
+      {
+        "libraryId": "bujeon",
+        "loanStatus": "borrowed"
+      }
+    ]
+  },
+  {
+    "sessionId": "P09-s01",
+    "personaId": "P09",
+    "userId": "P09-s01",
+    "variant": "A",
+    "scenarioId": "jingbirok",
+    "isbn13": "9788974836726",
+    "failedCount": 0,
+    "shown": [
+      {
+        "libraryId": "myeongjang",
+        "loanStatus": "borrowed"
+      },
+      {
+        "libraryId": "yeonsan",
+        "loanStatus": "available"
+      },
+      {
+        "libraryId": "gudeok",
+        "loanStatus": "available"
+      },
+      {
+        "libraryId": "citizen",
+        "loanStatus": "available"
+      },
+      {
+        "libraryId": "bujeon",
+        "loanStatus": "borrowed"
+      }
+    ]
+  },
+  {
+    "sessionId": "P09-s02",
+    "personaId": "P09",
+    "userId": "P09-s02",
+    "variant": "B",
+    "scenarioId": "social-work",
+    "isbn13": "9788930042123",
+    "failedCount": 0,
+    "shown": [
+      {
+        "libraryId": "citizen",
+        "loanStatus": "available"
+      },
+      {
+        "libraryId": "busan",
+        "loanStatus": "available"
+      },
+      {
+        "libraryId": "yeonsan",
+        "loanStatus": "unknown"
+      },
+      {
+        "libraryId": "bujeon",
+        "loanStatus": "borrowed"
+      }
+    ]
+  },
+  {
+    "sessionId": "P09-s03",
+    "personaId": "P09",
+    "userId": "P09-s03",
+    "variant": "A",
+    "scenarioId": "marketing",
+    "isbn13": "9791160781234",
+    "failedCount": 0,
+    "shown": [
+      {
+        "libraryId": "seodong",
+        "loanStatus": "borrowed"
+      },
+      {
+        "libraryId": "citizen",
+        "loanStatus": "borrowed"
+      },
+      {
+        "libraryId": "busan",
+        "loanStatus": "available"
+      }
+    ]
+  },
+  {
+    "sessionId": "P09-s04",
+    "personaId": "P09",
+    "userId": "P09-s04",
+    "variant": "B",
+    "scenarioId": "seino",
+    "isbn13": "9791168473690",
+    "failedCount": 0,
+    "shown": [
+      {
+        "libraryId": "busan",
+        "loanStatus": "unknown"
+      },
+      {
+        "libraryId": "citizen",
+        "loanStatus": "borrowed"
+      },
+      {
+        "libraryId": "haeundae",
+        "loanStatus": "borrowed"
+      },
+      {
+        "libraryId": "bansong",
+        "loanStatus": "borrowed"
+      },
+      {
+        "libraryId": "yeonsan",
+        "loanStatus": "borrowed"
+      }
+    ]
+  },
+  {
+    "sessionId": "P09-s05",
+    "personaId": "P09",
+    "userId": "P09-s05",
+    "variant": "A",
+    "scenarioId": "little-prince",
+    "isbn13": "9788932917245",
+    "failedCount": 0,
+    "shown": [
+      {
+        "libraryId": "seodong",
+        "loanStatus": "available"
+      },
+      {
+        "libraryId": "gudeok",
+        "loanStatus": "borrowed"
+      },
+      {
+        "libraryId": "myeongjang",
+        "loanStatus": "available"
+      },
+      {
+        "libraryId": "saha",
+        "loanStatus": "unknown"
+      },
+      {
+        "libraryId": "citizen",
+        "loanStatus": "available"
+      }
+    ]
+  },
+  {
+    "sessionId": "P09-s06",
+    "personaId": "P09",
+    "userId": "P09-s06",
+    "variant": "B",
+    "scenarioId": "cloud-bread",
+    "isbn13": "9788953524590",
+    "failedCount": 0,
+    "shown": [
+      {
+        "libraryId": "citizen",
+        "loanStatus": "available"
+      },
+      {
+        "libraryId": "saha",
+        "loanStatus": "available"
+      },
+      {
+        "libraryId": "busan",
+        "loanStatus": "available"
+      },
+      {
+        "libraryId": "gupo",
+        "loanStatus": "borrowed"
+      },
+      {
+        "libraryId": "gudeok",
+        "loanStatus": "borrowed"
+      }
+    ]
+  },
+  {
+    "sessionId": "P09-s07",
+    "personaId": "P09",
+    "userId": "P09-s07",
+    "variant": "A",
+    "scenarioId": "engineer-exam",
+    "isbn13": "9791140711102",
+    "failedCount": 0,
+    "shown": [
+      {
+        "libraryId": "saha",
+        "loanStatus": "borrowed"
+      },
+      {
+        "libraryId": "citizen",
+        "loanStatus": "borrowed"
+      },
+      {
+        "libraryId": "gudeok",
+        "loanStatus": "available"
+      },
+      {
+        "libraryId": "busan",
+        "loanStatus": "borrowed"
+      }
+    ]
+  },
+  {
+    "sessionId": "P09-s08",
+    "personaId": "P09",
+    "userId": "P09-s08",
+    "variant": "B",
+    "scenarioId": "omniscient-reader",
+    "isbn13": "9788934996781",
+    "failedCount": 0,
+    "shown": [
+      {
+        "libraryId": "yeonsan",
+        "loanStatus": "available"
+      },
+      {
+        "libraryId": "haeundae",
+        "loanStatus": "borrowed"
+      },
+      {
+        "libraryId": "citizen",
+        "loanStatus": "borrowed"
+      }
+    ]
+  },
+  {
+    "sessionId": "P09-s09",
+    "personaId": "P09",
+    "userId": "P09-s09",
+    "variant": "A",
+    "scenarioId": "translation",
+    "isbn13": "9788991799325",
+    "failedCount": 1,
+    "shown": [
+      {
+        "libraryId": "gudeok",
+        "loanStatus": "available"
+      },
+      {
+        "libraryId": "citizen",
+        "loanStatus": "borrowed"
+      },
+      {
+        "libraryId": "busan",
+        "loanStatus": "available"
+      },
+      {
+        "libraryId": "myeongjang",
+        "loanStatus": "unknown"
+      }
+    ]
+  },
+  {
+    "sessionId": "P09-s10",
+    "personaId": "P09",
+    "userId": "P09-s10",
+    "variant": "A",
+    "scenarioId": "korean-expressions",
+    "isbn13": "9791155192346",
+    "failedCount": 0,
+    "shown": [
+      {
+        "libraryId": "citizen",
+        "loanStatus": "borrowed"
+      },
+      {
+        "libraryId": "busan",
+        "loanStatus": "available"
+      }
+    ]
+  },
+  {
+    "sessionId": "P09-s11",
+    "personaId": "P09",
+    "userId": "P09-s11",
+    "variant": "B",
+    "scenarioId": "jingbirok",
+    "isbn13": "9788974836726",
+    "failedCount": 0,
+    "shown": [
+      {
+        "libraryId": "yeonsan",
+        "loanStatus": "available"
+      },
+      {
+        "libraryId": "gudeok",
+        "loanStatus": "available"
+      },
+      {
+        "libraryId": "citizen",
+        "loanStatus": "available"
+      },
+      {
+        "libraryId": "myeongjang",
+        "loanStatus": "borrowed"
+      },
+      {
+        "libraryId": "bujeon",
+        "loanStatus": "borrowed"
+      }
+    ]
+  },
+  {
+    "sessionId": "P09-s12",
+    "personaId": "P09",
+    "userId": "P09-s12",
+    "variant": "A",
+    "scenarioId": "social-work",
+    "isbn13": "9788930042123",
+    "failedCount": 0,
+    "shown": [
+      {
+        "libraryId": "bujeon",
+        "loanStatus": "borrowed"
+      },
+      {
+        "libraryId": "yeonsan",
+        "loanStatus": "unknown"
+      },
+      {
+        "libraryId": "citizen",
+        "loanStatus": "available"
+      },
+      {
+        "libraryId": "busan",
+        "loanStatus": "available"
+      }
+    ]
+  },
+  {
+    "sessionId": "P10-s01",
+    "personaId": "P10",
+    "userId": "P10-s01",
+    "variant": "A",
+    "scenarioId": "social-work",
+    "isbn13": "9788930042123",
+    "failedCount": 0,
+    "shown": [
+      {
+        "libraryId": "bujeon",
+        "loanStatus": "borrowed"
+      },
+      {
+        "libraryId": "yeonsan",
+        "loanStatus": "unknown"
+      },
+      {
+        "libraryId": "citizen",
+        "loanStatus": "available"
+      },
+      {
+        "libraryId": "busan",
+        "loanStatus": "available"
+      }
+    ]
+  },
+  {
+    "sessionId": "P10-s02",
+    "personaId": "P10",
+    "userId": "P10-s02",
+    "variant": "B",
+    "scenarioId": "marketing",
+    "isbn13": "9791160781234",
+    "failedCount": 0,
+    "shown": [
+      {
+        "libraryId": "busan",
+        "loanStatus": "available"
+      },
+      {
+        "libraryId": "seodong",
+        "loanStatus": "borrowed"
+      },
+      {
+        "libraryId": "citizen",
+        "loanStatus": "borrowed"
+      }
+    ]
+  },
+  {
+    "sessionId": "P10-s03",
+    "personaId": "P10",
+    "userId": "P10-s03",
+    "variant": "A",
+    "scenarioId": "seino",
+    "isbn13": "9791168473690",
+    "failedCount": 0,
+    "shown": [
+      {
+        "libraryId": "citizen",
+        "loanStatus": "borrowed"
+      },
+      {
+        "libraryId": "haeundae",
+        "loanStatus": "borrowed"
+      },
+      {
+        "libraryId": "bansong",
+        "loanStatus": "borrowed"
+      },
+      {
+        "libraryId": "yeonsan",
+        "loanStatus": "borrowed"
+      },
+      {
+        "libraryId": "busan",
+        "loanStatus": "unknown"
+      }
+    ]
+  },
+  {
+    "sessionId": "P10-s04",
+    "personaId": "P10",
+    "userId": "P10-s04",
+    "variant": "B",
+    "scenarioId": "little-prince",
+    "isbn13": "9788932917245",
+    "failedCount": 0,
+    "shown": [
+      {
+        "libraryId": "seodong",
+        "loanStatus": "available"
+      },
+      {
+        "libraryId": "myeongjang",
+        "loanStatus": "available"
+      },
+      {
+        "libraryId": "citizen",
+        "loanStatus": "available"
+      },
+      {
+        "libraryId": "saha",
+        "loanStatus": "unknown"
+      },
+      {
+        "libraryId": "gudeok",
+        "loanStatus": "borrowed"
+      }
+    ]
+  },
+  {
+    "sessionId": "P10-s05",
+    "personaId": "P10",
+    "userId": "P10-s05",
+    "variant": "A",
+    "scenarioId": "cloud-bread",
+    "isbn13": "9788953524590",
+    "failedCount": 0,
+    "shown": [
+      {
+        "libraryId": "gupo",
+        "loanStatus": "borrowed"
+      },
+      {
+        "libraryId": "citizen",
+        "loanStatus": "available"
+      },
+      {
+        "libraryId": "saha",
+        "loanStatus": "available"
+      },
+      {
+        "libraryId": "busan",
+        "loanStatus": "available"
+      },
+      {
+        "libraryId": "gudeok",
+        "loanStatus": "borrowed"
+      }
+    ]
+  },
+  {
+    "sessionId": "P10-s06",
+    "personaId": "P10",
+    "userId": "P10-s06",
+    "variant": "B",
+    "scenarioId": "engineer-exam",
+    "isbn13": "9791140711102",
+    "failedCount": 0,
+    "shown": [
+      {
+        "libraryId": "gudeok",
+        "loanStatus": "available"
+      },
+      {
+        "libraryId": "saha",
+        "loanStatus": "borrowed"
+      },
+      {
+        "libraryId": "citizen",
+        "loanStatus": "borrowed"
+      },
+      {
+        "libraryId": "busan",
+        "loanStatus": "borrowed"
+      }
+    ]
+  },
+  {
+    "sessionId": "P10-s07",
+    "personaId": "P10",
+    "userId": "P10-s07",
+    "variant": "A",
+    "scenarioId": "omniscient-reader",
+    "isbn13": "9788934996781",
+    "failedCount": 0,
+    "shown": [
+      {
+        "libraryId": "haeundae",
+        "loanStatus": "borrowed"
+      },
+      {
+        "libraryId": "yeonsan",
+        "loanStatus": "available"
+      },
+      {
+        "libraryId": "citizen",
+        "loanStatus": "borrowed"
+      }
+    ]
+  },
+  {
+    "sessionId": "P10-s08",
+    "personaId": "P10",
+    "userId": "P10-s08",
+    "variant": "B",
+    "scenarioId": "translation",
+    "isbn13": "9788991799325",
+    "failedCount": 1,
+    "shown": [
+      {
+        "libraryId": "gudeok",
+        "loanStatus": "available"
+      },
+      {
+        "libraryId": "busan",
+        "loanStatus": "available"
+      },
+      {
+        "libraryId": "myeongjang",
+        "loanStatus": "unknown"
+      },
+      {
+        "libraryId": "citizen",
+        "loanStatus": "borrowed"
+      }
+    ]
+  },
+  {
+    "sessionId": "P10-s09",
+    "personaId": "P10",
+    "userId": "P10-s09",
+    "variant": "A",
+    "scenarioId": "korean-expressions",
+    "isbn13": "9791155192346",
+    "failedCount": 0,
+    "shown": [
+      {
+        "libraryId": "citizen",
+        "loanStatus": "borrowed"
+      },
+      {
+        "libraryId": "busan",
+        "loanStatus": "available"
+      }
+    ]
+  },
+  {
+    "sessionId": "P10-s10",
+    "personaId": "P10",
+    "userId": "P10-s10",
+    "variant": "A",
+    "scenarioId": "jingbirok",
+    "isbn13": "9788974836726",
+    "failedCount": 0,
+    "shown": [
+      {
+        "libraryId": "myeongjang",
+        "loanStatus": "borrowed"
+      },
+      {
+        "libraryId": "yeonsan",
+        "loanStatus": "available"
+      },
+      {
+        "libraryId": "gudeok",
+        "loanStatus": "available"
+      },
+      {
+        "libraryId": "citizen",
+        "loanStatus": "available"
+      },
+      {
+        "libraryId": "bujeon",
+        "loanStatus": "borrowed"
+      }
+    ]
+  },
+  {
+    "sessionId": "P10-s11",
+    "personaId": "P10",
+    "userId": "P10-s11",
+    "variant": "B",
+    "scenarioId": "social-work",
+    "isbn13": "9788930042123",
+    "failedCount": 0,
+    "shown": [
+      {
+        "libraryId": "citizen",
+        "loanStatus": "available"
+      },
+      {
+        "libraryId": "busan",
+        "loanStatus": "available"
+      },
+      {
+        "libraryId": "yeonsan",
+        "loanStatus": "unknown"
+      },
+      {
+        "libraryId": "bujeon",
+        "loanStatus": "borrowed"
+      }
+    ]
+  },
+  {
+    "sessionId": "P10-s12",
+    "personaId": "P10",
+    "userId": "P10-s12",
+    "variant": "A",
+    "scenarioId": "marketing",
+    "isbn13": "9791160781234",
+    "failedCount": 0,
+    "shown": [
+      {
+        "libraryId": "seodong",
+        "loanStatus": "borrowed"
+      },
+      {
+        "libraryId": "citizen",
+        "loanStatus": "borrowed"
+      },
+      {
+        "libraryId": "busan",
+        "loanStatus": "available"
+      }
+    ]
+  }
+]

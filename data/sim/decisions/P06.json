@@ -1,0 +1,14 @@
+{"personaId":"P06","decisions":[
+{"sessionId":"P06-s01","selectedRank":1,"seconds":4,"reason":"오 연산 대출 가능, 광안동에서 가깝네. 바로 누름"},
+{"sessionId":"P06-s02","selectedRank":1,"seconds":6,"reason":"안내 문구는 패스, 맨 위 대출 가능이니까 어딘지 지도로 찍어봄"},
+{"sessionId":"P06-s03","selectedRank":null,"seconds":4,"reason":"사상구? 너무 멀어. 됐어 나감"},
+{"sessionId":"P06-s04","selectedRank":2,"seconds":6,"reason":"맨 위는 대출 중이고 연산이 대출 가능, 제일 가까우니까 이거"},
+{"sessionId":"P06-s05","selectedRank":1,"seconds":5,"reason":"가까운 연산은 확인 필요라 애매, 그냥 맨 위 대출 가능 눌러서 위치 봄"},
+{"sessionId":"P06-s06","selectedRank":null,"seconds":4,"reason":"대출 가능한 데가 사상 하나뿐? 멀어서 패스"},
+{"sessionId":"P06-s07","selectedRank":null,"seconds":3,"reason":"다 대출 중이네. 에이 끝"},
+{"sessionId":"P06-s08","selectedRank":1,"seconds":4,"reason":"맨 위 대출 가능, 금정이면 그럭저럭. 지도로 확인"},
+{"sessionId":"P06-s09","selectedRank":1,"seconds":3,"reason":"위에 다 대출 가능이네, 첫 번째 바로 누름"},
+{"sessionId":"P06-s10","selectedRank":null,"seconds":4,"reason":"서구 하나만 가능, 너무 멀어서 안 감"},
+{"sessionId":"P06-s11","selectedRank":2,"seconds":5,"reason":"해운대 가까운데 대출 중이라 아쉽, 연산 대출 가능 누름"},
+{"sessionId":"P06-s12","selectedRank":1,"seconds":5,"reason":"문구 안 읽음, 맨 위 대출 가능 어딘지만 봄"}
+]}

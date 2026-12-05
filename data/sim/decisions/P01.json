@@ -1,0 +1,14 @@
+{"personaId":"P01","decisions":[
+{"sessionId":"P01-s01","selectedRank":3,"seconds":6,"reason":"맨 위 서동 가까운데 대출 중이네, 쭉 내려보니 대출 가능은 부산도서관뿐이라 일단 눌러봄"},
+{"sessionId":"P01-s02","selectedRank":1,"seconds":4,"reason":"밑에 다 대출 중이고 첫 번째만 상태 확인 필요라 혹시 몰라서 그거 눌러봄"},
+{"sessionId":"P01-s03","selectedRank":1,"seconds":2,"reason":"첫 번째가 서동인데 대출 가능, 집 근처라 바로 탭"},
+{"sessionId":"P01-s04","selectedRank":1,"seconds":2,"reason":"맨 위 대출 가능 떠 있어서 고민 없이 눌렀음"},
+{"sessionId":"P01-s05","selectedRank":1,"seconds":2,"reason":"습관처럼 첫 번째 바로 눌렀는데 누르고 보니 대출 중이었음"},
+{"sessionId":"P01-s06","selectedRank":1,"seconds":2,"reason":"첫 번째 대출 가능이라 바로 탭, 위치만 보려고"},
+{"sessionId":"P01-s07","selectedRank":1,"seconds":3,"reason":"위에 안내문 하나 있는데 대충 넘기고 첫 번째 대출 가능이라 바로 누름"},
+{"sessionId":"P01-s08","selectedRank":1,"seconds":2,"reason":"맨 위 대출 가능, 그냥 바로 눌러서 어딘지 확인"},
+{"sessionId":"P01-s09","selectedRank":2,"seconds":4,"reason":"첫 번째 대출 중이라 바로 아래 대출 가능한 연산 눌러봄"},
+{"sessionId":"P01-s10","selectedRank":3,"seconds":5,"reason":"위에 두 개는 대출 중이랑 확인 필요라 패스, 처음 나오는 대출 가능 눌렀음"},
+{"sessionId":"P01-s11","selectedRank":1,"seconds":2,"reason":"첫 번째 대출 가능이라 바로 탭, 거리는 지도로 보면 되니까"},
+{"sessionId":"P01-s12","selectedRank":null,"seconds":5,"reason":"쭉 봤는데 전부 대출 중에 마지막은 확인 필요라 그냥 나감, 시간 아까움"}
+]}
