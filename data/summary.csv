@@ -1,0 +1,8 @@
+variant,users,exposures,selected,select_rate,median_seconds,available_selected,available_select_rate,first_rank_selected,failed_rate,identical_screens
+A,62,62,50,0.8065,14,47,0.9400,8,0.0307,4
+B,58,58,46,0.7931,9,43,0.9348,34,0.0173,8
+
+# select_rate two-proportion z-test: diff=-0.0133, z=-0.1827, p=0.8551
+# select_rate CMH stratified by isbn13 (adjusted): chi2=0.2962, p=0.5863, OR=1.5263
+# seconds Mann-Whitney U (exploratory): U=1372.5, z=1.6337, p=0.1023
+# available_select_rate two-proportion z-test: diff=-0.0052, z=-0.1055, p=0.9160

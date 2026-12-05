@@ -1,0 +1,14 @@
+{"personaId":"P08","decisions":[
+{"sessionId":"P08-s01","selectedRank":1,"seconds":24,"reason":"맨 위가 대출 가능이고 사상구라서 명지에서 버스로 갈 수 있을 것 같아요, 지도에서 위치 보고 싶어요."},
+{"sessionId":"P08-s02","selectedRank":3,"seconds":42,"reason":"첫 번째는 대출 중이라서 아래 봤어요, 서구가 강서구랑 조금 가까울 것 같아서 구덕도서관 눌러서 위치 확인해요."},
+{"sessionId":"P08-s03","selectedRank":2,"seconds":34,"reason":"두 개 다 대출 가능인데 사상구 부산도서관이 우리 집에서 버스로 더 가까울 것 같아요."},
+{"sessionId":"P08-s04","selectedRank":3,"seconds":30,"reason":"위에 두 개는 대출 중, 부산도서관만 대출 가능이라서 눌러요."},
+{"sessionId":"P08-s05","selectedRank":null,"seconds":40,"reason":"다 대출 중이고 '상태 확인 필요'는 무슨 뜻인지 잘 몰라서 그냥 나가요."},
+{"sessionId":"P08-s06","selectedRank":1,"seconds":38,"reason":"사하구는 가깝지만 상태 확인 필요라서 모르겠어요, 대출 가능한 첫 번째 서동도서관이 어디 있는지 지도에서 보려고 눌러요."},
+{"sessionId":"P08-s07","selectedRank":2,"seconds":32,"reason":"대출 가능이 세 개 있는데 사하구 신평동은 강서구에서 버스로 갈 수 있을 것 같아서 눌러요."},
+{"sessionId":"P08-s08","selectedRank":3,"seconds":36,"reason":"대출 가능은 구덕도서관 하나뿐이라서 위치 보려고 눌러요."},
+{"sessionId":"P08-s09","selectedRank":1,"seconds":26,"reason":"연산동은 멀 것 같지만 대출 가능은 이것 하나라서 지도에서 얼마나 먼지 봐요."},
+{"sessionId":"P08-s10","selectedRank":2,"seconds":48,"reason":"위에 안내 문장이 어려워서 번역 앱으로 봤어요, 대출 가능 중에 사상구 부산도서관이 가까울 것 같아서 눌러요."},
+{"sessionId":"P08-s11","selectedRank":2,"seconds":22,"reason":"첫 번째는 대출 중, 두 번째 부산도서관은 대출 가능이고 사상구라서 바로 눌러요."},
+{"sessionId":"P08-s12","selectedRank":2,"seconds":36,"reason":"위에 세 개 다 대출 가능인데 서구 동대신동이 우리 집 쪽에서 더 가까울 것 같아서 구덕도서관 눌러요."}
+]}

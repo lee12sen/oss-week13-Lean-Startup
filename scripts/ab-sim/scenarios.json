@@ -1,0 +1,125 @@
+{
+  "note": "A/B 시뮬레이션용 예시 데이터. feedback/screen-description.md의 페르소나별 결과와 같고, libraries는 대출 상태 API 응답 순서(A 그룹 순서)다. 실제 소장·대출 상태가 아니다.",
+  "scenarios": [
+    {
+      "id": "marketing",
+      "bookTitle": "마케팅 관리",
+      "isbn13": "9791160781234",
+      "failedCount": 0,
+      "libraries": [
+        { "libraryId": "seodong", "libraryName": "부산광역시립서동도서관", "address": "부산광역시 금정구 서동", "loanStatus": "borrowed" },
+        { "libraryId": "citizen", "libraryName": "부산광역시립시민도서관", "address": "부산광역시 부산진구 초읍동", "loanStatus": "borrowed" },
+        { "libraryId": "busan", "libraryName": "부산도서관", "address": "부산광역시 사상구 덕포동", "loanStatus": "available" }
+      ]
+    },
+    {
+      "id": "seino",
+      "bookTitle": "세이노의 가르침",
+      "isbn13": "9791168473690",
+      "failedCount": 0,
+      "libraries": [
+        { "libraryId": "citizen", "libraryName": "부산광역시립시민도서관", "address": "부산광역시 부산진구 초읍동", "loanStatus": "borrowed" },
+        { "libraryId": "haeundae", "libraryName": "부산광역시립해운대도서관", "address": "부산광역시 해운대구 우동", "loanStatus": "borrowed" },
+        { "libraryId": "bansong", "libraryName": "부산광역시립반송도서관", "address": "부산광역시 해운대구 반송동", "loanStatus": "borrowed" },
+        { "libraryId": "yeonsan", "libraryName": "부산광역시립연산도서관", "address": "부산광역시 연제구 연산동", "loanStatus": "borrowed" },
+        { "libraryId": "busan", "libraryName": "부산도서관", "address": "부산광역시 사상구 덕포동", "loanStatus": "unknown" }
+      ]
+    },
+    {
+      "id": "little-prince",
+      "bookTitle": "어린 왕자",
+      "isbn13": "9788932917245",
+      "failedCount": 0,
+      "libraries": [
+        { "libraryId": "seodong", "libraryName": "부산광역시립서동도서관", "address": "부산광역시 금정구 서동", "loanStatus": "available" },
+        { "libraryId": "gudeok", "libraryName": "부산광역시립구덕도서관", "address": "부산광역시 서구 동대신동", "loanStatus": "borrowed" },
+        { "libraryId": "myeongjang", "libraryName": "부산광역시립명장도서관", "address": "부산광역시 동래구 명장동", "loanStatus": "available" },
+        { "libraryId": "saha", "libraryName": "부산광역시립사하도서관", "address": "부산광역시 사하구 신평동", "loanStatus": "unknown" },
+        { "libraryId": "citizen", "libraryName": "부산광역시립시민도서관", "address": "부산광역시 부산진구 초읍동", "loanStatus": "available" }
+      ]
+    },
+    {
+      "id": "cloud-bread",
+      "bookTitle": "구름빵",
+      "isbn13": "9788953524590",
+      "failedCount": 0,
+      "libraries": [
+        { "libraryId": "gupo", "libraryName": "부산광역시립구포도서관", "address": "부산광역시 북구 구포동", "loanStatus": "borrowed" },
+        { "libraryId": "citizen", "libraryName": "부산광역시립시민도서관", "address": "부산광역시 부산진구 초읍동", "loanStatus": "available" },
+        { "libraryId": "saha", "libraryName": "부산광역시립사하도서관", "address": "부산광역시 사하구 신평동", "loanStatus": "available" },
+        { "libraryId": "busan", "libraryName": "부산도서관", "address": "부산광역시 사상구 덕포동", "loanStatus": "available" },
+        { "libraryId": "gudeok", "libraryName": "부산광역시립구덕도서관", "address": "부산광역시 서구 동대신동", "loanStatus": "borrowed" }
+      ]
+    },
+    {
+      "id": "engineer-exam",
+      "bookTitle": "2025 시나공 정보처리기사 필기",
+      "isbn13": "9791140711102",
+      "failedCount": 0,
+      "libraries": [
+        { "libraryId": "saha", "libraryName": "부산광역시립사하도서관", "address": "부산광역시 사하구 신평동", "loanStatus": "borrowed" },
+        { "libraryId": "citizen", "libraryName": "부산광역시립시민도서관", "address": "부산광역시 부산진구 초읍동", "loanStatus": "borrowed" },
+        { "libraryId": "gudeok", "libraryName": "부산광역시립구덕도서관", "address": "부산광역시 서구 동대신동", "loanStatus": "available" },
+        { "libraryId": "busan", "libraryName": "부산도서관", "address": "부산광역시 사상구 덕포동", "loanStatus": "borrowed" }
+      ]
+    },
+    {
+      "id": "omniscient-reader",
+      "bookTitle": "전지적 독자 시점 Part 1. 1",
+      "isbn13": "9788934996781",
+      "failedCount": 0,
+      "libraries": [
+        { "libraryId": "haeundae", "libraryName": "부산광역시립해운대도서관", "address": "부산광역시 해운대구 우동", "loanStatus": "borrowed" },
+        { "libraryId": "yeonsan", "libraryName": "부산광역시립연산도서관", "address": "부산광역시 연제구 연산동", "loanStatus": "available" },
+        { "libraryId": "citizen", "libraryName": "부산광역시립시민도서관", "address": "부산광역시 부산진구 초읍동", "loanStatus": "borrowed" }
+      ]
+    },
+    {
+      "id": "translation",
+      "bookTitle": "번역의 탄생",
+      "isbn13": "9788991799325",
+      "failedCount": 1,
+      "libraries": [
+        { "libraryId": "gudeok", "libraryName": "부산광역시립구덕도서관", "address": "부산광역시 서구 동대신동", "loanStatus": "available" },
+        { "libraryId": "citizen", "libraryName": "부산광역시립시민도서관", "address": "부산광역시 부산진구 초읍동", "loanStatus": "borrowed" },
+        { "libraryId": "busan", "libraryName": "부산도서관", "address": "부산광역시 사상구 덕포동", "loanStatus": "available" },
+        { "libraryId": "myeongjang", "libraryName": "부산광역시립명장도서관", "address": "부산광역시 동래구 명장동", "loanStatus": "unknown" }
+      ]
+    },
+    {
+      "id": "korean-expressions",
+      "bookTitle": "외국인을 위한 한국어 표현 사전",
+      "isbn13": "9791155192346",
+      "failedCount": 0,
+      "libraries": [
+        { "libraryId": "citizen", "libraryName": "부산광역시립시민도서관", "address": "부산광역시 부산진구 초읍동", "loanStatus": "borrowed" },
+        { "libraryId": "busan", "libraryName": "부산도서관", "address": "부산광역시 사상구 덕포동", "loanStatus": "available" }
+      ]
+    },
+    {
+      "id": "jingbirok",
+      "bookTitle": "징비록",
+      "isbn13": "9788974836726",
+      "failedCount": 0,
+      "libraries": [
+        { "libraryId": "myeongjang", "libraryName": "부산광역시립명장도서관", "address": "부산광역시 동래구 명장동", "loanStatus": "borrowed" },
+        { "libraryId": "yeonsan", "libraryName": "부산광역시립연산도서관", "address": "부산광역시 연제구 연산동", "loanStatus": "available" },
+        { "libraryId": "gudeok", "libraryName": "부산광역시립구덕도서관", "address": "부산광역시 서구 동대신동", "loanStatus": "available" },
+        { "libraryId": "citizen", "libraryName": "부산광역시립시민도서관", "address": "부산광역시 부산진구 초읍동", "loanStatus": "available" },
+        { "libraryId": "bujeon", "libraryName": "부산광역시립부전도서관", "address": "부산광역시 부산진구 부전동", "loanStatus": "borrowed" }
+      ]
+    },
+    {
+      "id": "social-work",
+      "bookTitle": "사회복지실천론",
+      "isbn13": "9788930042123",
+      "failedCount": 0,
+      "libraries": [
+        { "libraryId": "bujeon", "libraryName": "부산광역시립부전도서관", "address": "부산광역시 부산진구 부전동", "loanStatus": "borrowed" },
+        { "libraryId": "yeonsan", "libraryName": "부산광역시립연산도서관", "address": "부산광역시 연제구 연산동", "loanStatus": "unknown" },
+        { "libraryId": "citizen", "libraryName": "부산광역시립시민도서관", "address": "부산광역시 부산진구 초읍동", "loanStatus": "available" },
+        { "libraryId": "busan", "libraryName": "부산도서관", "address": "부산광역시 사상구 덕포동", "loanStatus": "available" }
+      ]
+    }
+  ]
+}

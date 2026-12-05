@@ -1,0 +1,14 @@
+{"personaId":"P04","decisions":[
+{"sessionId":"P04-s01","selectedRank":3,"seconds":16,"reason":"구포는 대출 중이라 아쉽고, 대출 가능한 곳 중 사상 덕포동 부산도서관이 화명동에서 차로 가깝고 커서 아이 책도 같이 빌리기 좋을 것 같아 위치 확인하려고 눌렀어요."},
+{"sessionId":"P04-s02","selectedRank":null,"seconds":10,"reason":"빌릴 수 있는 데가 서구 동대신동 한 곳뿐인데 화명동에서 너무 멀고, 애들 챙기다 보니 그냥 나중에 보자 하고 닫았어요."},
+{"sessionId":"P04-s03","selectedRank":1,"seconds":9,"reason":"대출 가능한 곳이 연산동 하나라 맨 위 카드 눌러서 지도에서 얼마나 먼지만 확인해 봤어요."},
+{"sessionId":"P04-s04","selectedRank":3,"seconds":14,"reason":"위 안내문 읽느라 잠깐 멈췄는데, 대출 가능한 곳 중 덕포동 부산도서관이 우리 집에서 제일 가까워서 그걸 눌렀어요."},
+{"sessionId":"P04-s05","selectedRank":1,"seconds":6,"reason":"맨 위 부산도서관이 대출 가능이고 집에서도 가까워서 바로 눌렀어요."},
+{"sessionId":"P04-s06","selectedRank":4,"seconds":18,"reason":"맨 위는 대출 중이고, 가능한 곳 중엔 초읍 시민도서관이 그나마 가까워서 주소 비교하다가 좀 걸려서 눌렀어요."},
+{"sessionId":"P04-s07","selectedRank":2,"seconds":12,"reason":"둘 다 대출 가능인데 초읍보다 덕포동이 화명동에서 가깝고 주말에 차 대기도 나을 것 같아 부산도서관을 눌렀어요."},
+{"sessionId":"P04-s08","selectedRank":3,"seconds":11,"reason":"위 두 곳은 대출 중이고 빌릴 수 있는 건 맨 아래 부산도서관이라 그걸 눌렀어요, 마침 가깝기도 하고요."},
+{"sessionId":"P04-s09","selectedRank":null,"seconds":8,"reason":"전부 대출 중이거나 확인 필요라 지금은 못 빌리겠다 싶어서 그냥 나왔어요."},
+{"sessionId":"P04-s10","selectedRank":3,"seconds":16,"reason":"아이 책이라 다른 그림책도 같이 빌릴 생각인데, 대출 가능한 세 곳 중 초읍 시민도서관이 금정구나 명장동보다 가까워서 눌렀어요."},
+{"sessionId":"P04-s11","selectedRank":4,"seconds":17,"reason":"제일 가까운 구포가 하필 대출 중이라 아쉬웠고, 가능한 곳 중 덕포동 부산도서관이 가까워서 내려가서 그걸 눌렀어요."},
+{"sessionId":"P04-s12","selectedRank":1,"seconds":10,"reason":"빌릴 수 있는 곳이 맨 위 구덕도서관 하나라 위치가 어딘지 확인하려고 눌러봤어요."}
+]}
