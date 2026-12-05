@@ -29,4 +29,4 @@
 
 ## 관련 코드
 
-- booksmap PR: TODO (링크 추가)
+- [booksmap#45](https://github.com/lee12sen/booksmap/pull/45): Mock 데이터 확장 (도서관 11곳, 페르소나가 찾는 도서 10권)
