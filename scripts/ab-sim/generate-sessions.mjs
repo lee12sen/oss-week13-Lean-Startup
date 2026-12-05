@@ -13,6 +13,9 @@ import { pathToFileURL, fileURLToPath } from 'node:url';
 
 const root = resolve(fileURLToPath(import.meta.url), '../../..');
 const booksmapDir = resolve(process.argv[2] ?? join(root, '..', 'booksmap'));
+// booksmap은 승자 A 배포(booksmap#47) 이후 실험 기본값이 꺼짐이다.
+// 시뮬레이션은 실험이 켜진 상태를 재현해야 하므로, 모듈을 불러오기 전에 플래그를 켠다.
+process.env.NEXT_PUBLIC_EXPERIMENT_ENABLED = 'true';
 const { getLibrarySortVariant, sortLibraryResults } = await import(
   pathToFileURL(join(booksmapDir, 'src/experiments/library-sort.ts')).href
 );
@@ -46,6 +49,9 @@ personas.forEach((persona, personaIndex) => {
     // 페르소나마다 시작 위치를 달리해 10권을 돌아가며 찾는다.
     const scenario = scenarios[(personaIndex + i) % scenarios.length];
     const variant = getLibrarySortVariant(userId);
+    if (!variant) {
+      throw new Error(`${userId}가 실험에서 제외됐습니다. booksmap의 실험 플래그나 rollout을 확인하세요.`);
+    }
     const shown = sortLibraryResults(scenario.libraries, variant);
 
     sessions.push({
