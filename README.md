@@ -40,7 +40,7 @@ decisions/                   결정 기록 (ADR)
 - [x] 2가지 변형(Variant) 구현 → [docs/04](docs/04-ab-experiment-design.md), [booksmap#46](https://github.com/lee12sen/booksmap/pull/46)
 - [x] Feature Flag로 사용자 그룹별 노출 제어 → [booksmap#46](https://github.com/lee12sen/booksmap/pull/46)
 - [x] 핵심 지표 데이터 수집 → [data](data/) (2주 대신 하루 시뮬레이션, [ADR-003](decisions/ADR-003-one-day-simulation.md))
-- [x] 통계적 유의성 검증, 승자 결정 → [docs/05](docs/05-results-and-decision.md) (유의한 차이 없음, A 유지)
+- [x] 통계적 유의성 검증, 승자 결정과 배포 → [docs/05](docs/05-results-and-decision.md) (유의한 차이 없음, A 유지), [booksmap#47](https://github.com/lee12sen/booksmap/pull/47)
 
 ## 결정 기록
 
