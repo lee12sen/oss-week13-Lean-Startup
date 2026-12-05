@@ -36,8 +36,8 @@ decisions/                   결정 기록 (ADR)
 - [ ] 피드백 분석과 초기 가설 검증 결과 → [docs/03](docs/03-usability-test-plan.md#결과-요약)
 
 ### 과제 2: A/B 테스트
-- [ ] 2가지 변형(Variant) 구현 → [docs/04](docs/04-ab-experiment-design.md)
-- [ ] Feature Flag로 사용자 그룹별 노출 제어
+- [ ] 2가지 변형(Variant) 구현 → [docs/04](docs/04-ab-experiment-design.md), [booksmap#46](https://github.com/lee12sen/booksmap/pull/46)
+- [ ] Feature Flag로 사용자 그룹별 노출 제어 → [booksmap#46](https://github.com/lee12sen/booksmap/pull/46)
 - [ ] 2주간 핵심 지표 데이터 수집 → [data](data/)
 - [ ] 통계적 유의성 검증, 승자 결정과 배포 → [docs/05](docs/05-results-and-decision.md)
 
@@ -46,3 +46,4 @@ decisions/                   결정 기록 (ADR)
 | 번호 | 결정 | 날짜 |
 |---|---|---|
 | [ADR-001](decisions/ADR-001-use-booksmap.md) | 실습 대상으로 새 앱 대신 BooksMap 사용 | 2026-12-05 |
+| [ADR-002](decisions/ADR-002-sort-within-5-libraries.md) | B 변형은 기존 5곳 안에서 정렬만 바꿈 | 2026-12-05 |

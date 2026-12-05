@@ -21,49 +21,47 @@
 | A (대조군) | 현재 순서 | 지금처럼 API 응답 순서대로 표시. 대출 상태는 각 카드의 배지로 표시 |
 | B (실험군) | 대출 가능 먼저 | 대출 가능 → 상태 확인 필요 → 대출 중 순서로 표시. 같은 상태 안에서는 현재 순서 유지 |
 
-### 결정 필요: 5곳 제한
+### 5곳 제한 안에서 정렬 (결정: [ADR-002](../decisions/ADR-002-sort-within-5-libraries.md))
 
-지금은 대출 상태를 조회하기 **전에** 5곳으로 자른다. 이대로 B를 만들면 그 5곳 안에서 순서만 바뀌므로, 5곳이 모두 대출 중이면 B도 A와 같은 결과가 나온다.
-
-| 선택지 | 장점 | 단점 |
-|---|---|---|
-| 1. 5곳 안에서 정렬만 바꿈 | 구현이 간단하고 API 호출 수가 같음. 순수하게 "정렬"의 효과만 측정 | 효과가 작게 나올 수 있음 |
-| 2. B만 더 많은 도서관을 조회한 뒤 대출 가능 먼저 5곳 표시 | 사용자에게 실제로 더 유용함 | API 호출과 응답 시간이 늘어 두 그룹의 조건이 달라짐 |
-
-1번으로 시작하고, 결과를 보고 2번을 다음 실험으로 검토하는 것을 제안한다.
+대출 상태를 조회하기 전에 5곳으로 자르는 기존 동작은 그대로 두고, 그 5곳 안에서 순서만 바꾼다. 두 그룹의 API 호출 수와 응답 시간이 같아서 정렬 효과만 측정할 수 있다.
 
 ## Feature Flag
 
-| 플래그 | 종류 | 내용 |
-|---|---|---|
-| `experiment.librarySort` | 실험 | 익명 사용자 ID(localStorage) 해시로 A/B 50:50 할당. 같은 사용자는 항상 같은 그룹 |
-| `ops.experimentEnabled` | 운영 | `false`면 모든 사용자에게 A를 보여주고 이벤트를 기록하지 않음 (킬 스위치) |
+구현: [booksmap#46](https://github.com/lee12sen/booksmap/pull/46)
 
-구현 방식은 week11 과제(`oss-week11-feature-flags`)의 플래그 구조를 재사용한다.
+| 플래그 | 종류 | 구현 |
+|---|---|---|
+| 실험 배정 | 실험 | `getLibrarySortVariant(userId)`. 브라우저마다 만든 익명 ID(localStorage)의 FNV-1a 해시로 A/B 50:50 배정. 같은 사용자는 항상 같은 그룹. 참여 비율은 `rollout`(현재 100%) |
+| `NEXT_PUBLIC_EXPERIMENT_ENABLED` | 운영 | `false`면 모든 사용자에게 A를 보여주고 이벤트를 기록하지 않음 (킬 스위치) |
+
+week11 과제의 구조(실험 플래그 + 운영 플래그, 해시 기반 일관된 배정)를 따르되, 참여 여부와 그룹 배정에 서로 다른 해시 키를 써서 두 결정이 엮이지 않게 했다.
 
 ## 지표
 
 | 구분 | 지표 | 정의 |
 |---|---|---|
-| 핵심 지표 | 도서관 선택률 | 도서관 결과를 본 세션 중 도서관 카드를 하나 이상 클릭한 세션 비율 |
-| 보조 지표 | 선택까지 걸린 시간 | 도서관 결과 노출부터 첫 카드 클릭까지의 시간 |
+| 핵심 지표 | 도서관 선택률 | `exposure` 중 같은 `exposureId`로 `library_select`가 하나 이상 있는 비율 |
+| 보조 지표 | 선택까지 걸린 시간 | 노출별 첫 `library_select`의 `msSinceExposure` 중앙값 |
 | 보조 지표 | 대출 가능 도서관 선택 비율 | 첫 번째로 클릭한 도서관이 대출 가능인 비율 |
 | 가드레일 | 대출 상태 조회 실패율 | 조회에 실패한 도서관 비율. B 구현이 조회에 영향을 주지 않았는지 확인 |
 
 ## 이벤트
 
+모든 이벤트에 공통으로 `experiment`, `userId`, `variant`, `source`(real / simulation), `timestamp`, `receivedAt`(서버 수신 시각)이 붙는다.
+
 | 이벤트 | 시점 | 속성 |
 |---|---|---|
-| `exposure` | 책을 고른 뒤 도서관 결과가 처음 표시될 때 | userId, variant, isbn13, availableCount, resultCount, timestamp |
-| `library_select` | 도서관 카드 클릭 | userId, variant, isbn13, libraryId, loanStatus, rank, timestamp |
+| `exposure` | 책을 고른 뒤 도서관 결과가 처음 표시될 때 | exposureId, isbn13, resultCount, availableCount, failedCount |
+| `library_select` | 목록 카드 또는 지도 마커로 도서관 선택 | exposureId, isbn13, libraryId, loanStatus, rank, via(list / map), msSinceExposure |
 
-`availableCount`가 0이거나 결과가 1곳뿐이면 A와 B의 화면이 같으므로 분석에서 따로 표시한다.
+`availableCount`가 0이거나 `resultCount`와 같으면 A와 B의 화면이 같으므로 분석에서 따로 표시한다.
 
 ## 기간과 표본
 
 - **기간:** 2주 (TODO: 시작일 ~ 종료일)
 - **트래픽:** 배포 URL로 들어오는 실제 접속을 수집하고, 표본이 부족하면 LLM 페르소나 기반 시뮬레이션 트래픽으로 보완한다. 두 출처는 `source` 속성으로 구분해 따로 분석한다.
-- **이벤트 저장:** TODO (`/api/metrics`는 GitHub 활동 지표용이라 별도 저장 방식이 필요)
+- **이벤트 저장:** `/api/events`가 서버의 `.experiment/events.jsonl`에 한 줄씩 저장하고, 브라우저 localStorage에도 사본을 남긴다. 실험이 끝나면 파일을 이 레포의 `data/`로 옮긴다. 서버 파일에 쓰므로 로컬이나 파일 시스템이 유지되는 서버에서만 수집된다.
+- **시뮬레이션 접속:** `/?uid=P01-001`처럼 접속하면 사용자 ID가 고정되고 `source`가 `simulation`으로 기록된다.
 - **최소 표본:** TODO (기준 선택률과 기대 효과 크기로 계산)
 
 ## 판정 기준

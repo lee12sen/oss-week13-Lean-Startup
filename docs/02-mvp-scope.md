@@ -15,7 +15,7 @@ booksmap main 기준 (2026-12-05, `13cd710`)
 | 도서명 검색 → 책 목록 | H1, H2 | 구현됨 (도서관정보나루 API) |
 | 책 선택 → 부산 도서관별 소장·대출 상태 | H2, H3 | 구현됨 (ISBN 기준, 최대 5곳) |
 | 도서관 위치 지도 표시 | H2 | 구현됨 (카카오맵) |
-| 도서관 결과 정렬 (현재 순서 / 대출 가능 먼저) | H3 | TODO (A/B 변형) |
+| 도서관 결과 정렬 (현재 순서 / 대출 가능 먼저) | H3 | 구현됨 (A/B 변형, booksmap#46) |
 | 사용자 위치 기준 거리·이동시간 | H2 | 예정 (이번 실습 범위 밖) |
 
 ## MVP에서 뺀 기능
@@ -32,4 +32,4 @@ booksmap main 기준 (2026-12-05, `13cd710`)
 
 ## 관련 코드
 
-- booksmap PR: TODO (Feature Flag와 정렬 변형 PR 링크 추가)
+- [booksmap#46](https://github.com/lee12sen/booksmap/pull/46): 도서관 결과 정렬 A/B 실험 (Feature Flag, B 정렬, 이벤트 로깅)
