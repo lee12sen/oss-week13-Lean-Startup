@@ -30,14 +30,14 @@ decisions/                   결정 기록 (ADR)
 ## 진행 현황
 
 ### 과제 1: MVP 구축
-- [ ] 문제 정의, 아이디어 선정, 핵심 가설 작성 → [docs/01](docs/01-problem-hypothesis.md)
-- [ ] 핵심 기능만 담은 MVP 구축 (1주) → [docs/02](docs/02-mvp-scope.md)
-- [ ] 페르소나 10명 사용성 테스트 → [personas](personas/personas.md), [docs/03](docs/03-usability-test-plan.md), [feedback](feedback/)
-- [ ] 피드백 분석과 초기 가설 검증 결과 → [docs/03](docs/03-usability-test-plan.md#결과-요약)
+- [x] 문제 정의, 아이디어 선정, 핵심 가설 작성 → [docs/01](docs/01-problem-hypothesis.md)
+- [x] 핵심 기능만 담은 MVP 구축 (1주) → [docs/02](docs/02-mvp-scope.md)
+- [x] 페르소나 10명 사용성 테스트 → [personas](personas/personas.md), [docs/03](docs/03-usability-test-plan.md), [feedback](feedback/)
+- [x] 피드백 분석과 초기 가설 검증 결과 → [docs/03](docs/03-usability-test-plan.md#결과-요약)
 
 ### 과제 2: A/B 테스트
-- [ ] 2가지 변형(Variant) 구현 → [docs/04](docs/04-ab-experiment-design.md), [booksmap#46](https://github.com/lee12sen/booksmap/pull/46)
-- [ ] Feature Flag로 사용자 그룹별 노출 제어 → [booksmap#46](https://github.com/lee12sen/booksmap/pull/46)
+- [x] 2가지 변형(Variant) 구현 → [docs/04](docs/04-ab-experiment-design.md), [booksmap#46](https://github.com/lee12sen/booksmap/pull/46)
+- [x] Feature Flag로 사용자 그룹별 노출 제어 → [booksmap#46](https://github.com/lee12sen/booksmap/pull/46)
 - [ ] 2주간 핵심 지표 데이터 수집 → [data](data/)
 - [ ] 통계적 유의성 검증, 승자 결정과 배포 → [docs/05](docs/05-results-and-decision.md)
 
